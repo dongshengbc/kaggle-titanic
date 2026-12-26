@@ -1,4 +1,6 @@
 import pandas as pd
+from sklearn.base import clone
+from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
@@ -9,31 +11,34 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 train_df = pd.read_csv("train.csv")
 
-train_fe = train_df.copy()
-train_fe["Title"] = train_fe["Name"].str.extract(
+test_df = pd.read_csv("test.csv")
+passengers = pd.concat([train_df.drop(columns="Survived"), test_df], ignore_index=True)
+passengers["Title"] = passengers["Name"].str.extract(
     r",\s*([^.]+)\.", expand=False
 )
-train_fe["Sex_num"] = train_fe["Sex"].map({"female": 0, "male": 1})
-train_fe["FamilySize"] = train_fe["SibSp"] + train_fe["Parch"] + 1
-train_fe["FamilyGroup"] = pd.cut(
-    train_fe["FamilySize"],
+passengers["Sex_num"] = passengers["Sex"].map({"female": 0, "male": 1})
+passengers["FamilySize"] = passengers["SibSp"] + passengers["Parch"] + 1
+passengers["FamilyGroup"] = pd.cut(
+    passengers["FamilySize"],
     bins=[0, 1, 4, float("inf")],
     labels=["Alone", "Small", "Large"],
 )
 
-train_fe["HasCabin"] = train_fe["Cabin"].notna().astype(int)
+passengers["HasCabin"] = passengers["Cabin"].notna().astype(int)
 
 # Count ticket holders across the full passenger list, including unlabeled rows.
-test_tickets = pd.read_csv("test.csv", usecols=["Ticket"])["Ticket"]
-ticket_counts = pd.concat([train_fe["Ticket"], test_tickets]).value_counts()
-train_fe["FarePerPerson"] = train_fe["Fare"] / train_fe["Ticket"].map(ticket_counts)
+ticket_counts = passengers["Ticket"].value_counts()
+passengers["FarePerPerson"] = passengers["Fare"] / passengers["Ticket"].map(ticket_counts)
+
+train_fe = passengers.iloc[:len(train_df)]
+test_fe = passengers.iloc[len(train_df):].reset_index(drop=True)
 
 num_cols = ["Sex_num", "Age", "Fare", "HasCabin", "FarePerPerson"]
 cat_cols = ["Pclass", "Title", "FamilyGroup"]
 feature_cols = num_cols + cat_cols
 
 X = train_fe[feature_cols]
-y = train_fe["Survived"].astype(int)
+y = train_df["Survived"].astype(int)
 
 preprocess = ColumnTransformer([
     (
@@ -59,15 +64,30 @@ pipe = Pipeline([
     ("model", LogisticRegression(max_iter=1000)),
 ])
 
-# 1) Single-split check (stratified so class ratio matches)
-X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.25, stratify=y, random_state=0
+forest = clone(pipe).set_params(
+    model=RandomForestClassifier(
+        n_estimators=300, max_depth=6, min_samples_leaf=3, random_state=42
+    )
 )
-pipe.fit(X_train, y_train)
-y_pred = pipe.predict(X_test)
-print(f"Holdout accuracy: {accuracy_score(y_test, y_pred):.4f}")
 
-# 2) More reliable CV estimate (imputer + scaler + OHE fit inside each fold)
-cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
-cv_scores = cross_val_score(pipe, X, y, cv=cv, scoring="accuracy")
-print(f"5-fold CV accuracy: {cv_scores.mean():.4f} +/- {cv_scores.std():.4f}")
+
+boosting = clone(pipe).set_params(model=GradientBoostingClassifier(random_state=42))
+
+
+if __name__ == "__main__":
+    X_train, X_test, y_train, y_test = train_test_split(
+        X, y, test_size=0.25, stratify=y, random_state=0
+    )
+    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+
+    for name, model in [
+        ("Logistic Regression", pipe),
+        ("Random Forest", forest),
+        ("Gradient Boosting", boosting),
+    ]:
+        model.fit(X_train, y_train)
+        accuracy = accuracy_score(y_test, model.predict(X_test))
+        scores = cross_val_score(model, X, y, cv=cv, scoring="accuracy")
+        print(name)
+        print(f"Holdout accuracy: {accuracy:.4f}")
+        print(f"5-fold CV accuracy: {scores.mean():.4f} +/- {scores.std():.4f}")
