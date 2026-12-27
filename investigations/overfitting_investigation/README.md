@@ -23,7 +23,7 @@ The [fold summary](../../results/overfitting_investigation_summary.md) and [raw 
 
 ## What would change the conclusion?
 
-1. **Experiment 2 — Repeat the splits.** Compare both models on matched folds for seeds 42 through 46. If the winner changes across seeds, the original advantage depends on the split. If boosting wins consistently, random split choice becomes a less convincing explanation.
+1. **[Experiment 2 — Repeat the splits](../repeated_cross_validation/README.md).** Boosting led on average for all five seeds, by 0.34 to 2.25 percentage points. The size of the lead varied, but these splits did not reproduce the Kaggle ranking reversal.
 2. **Experiment 3 — Hold out entire travel groups.** Keep passengers connected by ticket or inferred family in the same fold. If boosting loses more accuracy than logistic regression and its advantage disappears, shared travel groups may explain part of its local advantage. Group overlap alone does not establish label leakage.
 
-Both checks are pending. If boosting loses its advantage on unseen groups, test shallower trees or larger minimum leaf sizes on the same splits. If it stays ahead under both checks, leave the leaderboard reversal unresolved. See the [experiment plan](../../PLAN.md) for the comparison procedure.
+Experiment 3 is pending. If boosting loses its advantage on unseen groups, test shallower trees or larger minimum leaf sizes on the same splits. If it stays ahead under both checks, leave the leaderboard reversal unresolved. See the [experiment plan](../../PLAN.md) for the comparison procedure.

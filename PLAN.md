@@ -38,7 +38,9 @@ Compare v1 Gradient Boosting (`boosting`) and v2 Logistic Regression (`pipe`) us
 
 ### Outputs and decision
 
-Implement the checks in [diagnose_models.py](investigations/overfitting_investigation/diagnose_models.py) and run `.venv/bin/python -m investigations.overfitting_investigation.diagnose_models`. Save one row per model, split method, seed and fold in `results/overfitting_investigation_folds.csv` (100 rows). Summarize the results in `results/overfitting_investigation_summary.md`. Keep these runs separate from the submission log.
+- [Experiment 1](investigations/overfitting_investigation/README.md) records the ten seed-42 scores in `results/overfitting_investigation_folds.csv`.
+- [Experiment 2](investigations/repeated_cross_validation/README.md) includes seed 42 alongside four additional seeds. Use its 50 scores for the ordinary cross-validation baseline, counting seed 42 only once.
+- Experiment 3 will add 50 grouped scores. Keep diagnostic outputs separate from the submission log.
 
 If boosting consistently has a larger training gap and loses its validation advantage on unseen groups, test shallower trees or larger minimum leaf sizes on the same splits. If boosting stays ahead under both methods, leave the Kaggle reversal unexplained. If rankings vary, keep v2 as the baseline and report the variation. Reuse these splits for the feature experiments below.
 
