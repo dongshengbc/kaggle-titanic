@@ -52,17 +52,21 @@ def predict(model, train=X, test=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", choices=MODELS, default="boosting")
+    parser.add_argument("--model", choices=[*MODELS, "boosting-all"], default="boosting")
     parser.add_argument("--features", nargs="+", choices=FEATURES,
                         help="Optional feature variants for logistic regression")
     args = parser.parse_args()
     if args.features and args.model != "logistic":
         parser.error("--features requires --model logistic")
-    model, train, test = MODELS[args.model], X, test_fe[feature_cols]
-    if args.features:
-        model, train, test = build(args.features)
-    metrics = evaluate(model, train)
-    submission = predict(model, train, test)
+    if args.model == "boosting-all":
+        from investigations.passenger_relationships.boosting_all import submission_with_metrics
+        submission, metrics = submission_with_metrics()
+    else:
+        model, train, test = MODELS[args.model], X, test_fe[feature_cols]
+        if args.features:
+            model, train, test = build(args.features)
+        metrics = evaluate(model, train)
+        submission = predict(model, train, test)
     RESULTS.mkdir(exist_ok=True)
     versions = [
         int(path.stem.removeprefix("submission_v"))

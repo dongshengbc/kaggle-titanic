@@ -9,8 +9,7 @@ CATEGORICAL = ("Deck", "Embarked", "SexClass")
 FEATURES = NUMERIC + CATEGORICAL
 
 
-def build(extras):
-    """Replace FamilyGroup when testing exact size or its solo indicator."""
+def engineered_features():
     frame = passengers.copy()
     frame["TicketGroupSize"] = frame.groupby("Ticket")["PassengerId"].transform("size")
     frame["IsAlone"] = frame.FamilySize.eq(1).astype(int)
@@ -19,6 +18,12 @@ def build(extras):
     frame["AgeClass"] = frame.Age * frame.Pclass
     frame["SexClass"] = frame.Sex + "_" + frame.Pclass.astype(str)
 
+    return frame[list(FEATURES)]
+
+
+def build(extras):
+    """Replace FamilyGroup when testing exact size or its solo indicator."""
+    frame = passengers.assign(**engineered_features())
     numeric = num_cols + [f for f in NUMERIC if f in extras]
     categorical = cat_cols + [f for f in CATEGORICAL if f in extras]
     if "FamilySize" in extras or "IsAlone" in extras:

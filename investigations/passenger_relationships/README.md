@@ -61,3 +61,21 @@ The hybrid beat v2 on all five ordinary seeds and only one grouped seed. Its ear
 Run `.venv/bin/python -B -m investigations.passenger_relationships.hybrid` to refresh the comparison and verify the existing candidate. The submission log uses ordinary seed 42 for consistency with previous versions.
 
 Kaggle submission 60529424 scored 0.77272 on the public leaderboard, tying v2 despite 42 changed predictions. Keep v2 as the simpler baseline.
+
+## Audit of Gradient Boosting inputs
+
+The frozen v6 booster uses eight baseline features and nine family roles. Its survival features belong to the logistic branch. The separate [all-feature booster](boosting_all.py) fits one model for every passenger, including those with known family. It keeps FamilyGroup alongside FamilySize and IsAlone. Its 100 trees use depth 3, learning rate 0.1 and a minimum of 10 rows per leaf.
+
+| Group | Inputs | Inputs used in tree splits |
+| --- | ---: | ---: |
+| Baseline | 8 | 8 |
+| Earlier engineered features | 7 | 7 |
+| Roles | 9 | 4 |
+| Interactions | 8 | 3 |
+| Survival counts and rates | 16 | 8 |
+
+The [audit](../../results/boosting_all_features_audit.csv) maps 101 transformed columns to 48 original inputs for the full training fit. It counts actual internal nodes and sums impurity-based importance across each input's encoded columns. HusbandKnown appeared once and HusbandRate never appeared. A zero count is specific to this fit. The algorithm can select a correlated alternative.
+
+Each outer split rebuilds survival features from training labels with inner cross-fitting. [Matched scores](../../results/boosting_all_features_folds.csv) on seeds 47–51 averaged 83.70% ordinary and 80.05% grouped versus 84.24% and 82.02% for v6. These reused folds compare models on the same passengers. Keep the existing baselines.
+
+Run `.venv/bin/python -B -m investigations.passenger_relationships.boosting_all` to refresh the audit, scores and [local predictions](../../results/boosting_all_features_predictions.csv). Run `.venv/bin/python -B make_submission.py --model boosting-all` only to create a versioned submission and log seed-42 accuracy. The original boosting option remains available.
