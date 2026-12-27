@@ -1,0 +1,168 @@
+relation,PassengerId,Name,Age,Sex,Pclass,Ticket,SibSp,Parch,RelatedPassengerId,RelatedName,RelatedAge,RelatedSex,RelatedPclass,RelatedTicket,RelatedSibSp,RelatedParch,shared_ticket,shared_surname,reported_family_size,both_labeled
+Mother,8,"Palsson, Master. Gosta Leonard",2.0,male,3,349909,3,1,568,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",29.0,female,3,349909,0,4,True,True,True,True
+Mother,11,"Sandstrom, Miss. Marguerite Rut",4.0,female,3,PP 9549,1,1,395,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",24.0,female,3,PP 9549,0,2,True,True,True,True
+Mother,17,"Rice, Master. Eugene",2.0,male,3,382652,4,1,886,"Rice, Mrs. William (Margaret Norton)",39.0,female,3,382652,0,5,True,True,True,True
+Mother,25,"Palsson, Miss. Torborg Danira",8.0,female,3,349909,3,1,568,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",29.0,female,3,349909,0,4,True,True,True,True
+Mother,44,"Laroche, Miss. Simonne Marie Anne Andree",3.0,female,2,SC/Paris 2123,1,2,609,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",22.0,female,2,SC/Paris 2123,1,2,True,True,True,True
+Mother,51,"Panula, Master. Juha Niilo",7.0,male,3,3101295,4,1,639,"Panula, Mrs. Juha (Maria Emilia Ojala)",41.0,female,3,3101295,0,5,True,True,True,True
+Mother,59,"West, Miss. Constance Mirium",5.0,female,2,C.A. 34651,1,2,473,"West, Mrs. Edwy Arthur (Ada Mary Worth)",33.0,female,2,C.A. 34651,1,2,True,True,True,True
+Mother,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,679,"Goodwin, Mrs. Frederick (Augusta Tyler)",43.0,female,3,CA 2144,1,6,True,True,True,True
+Mother,64,"Skoog, Master. Harald",4.0,male,3,347088,3,2,168,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",45.0,female,3,347088,1,4,True,True,True,True
+Mother,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,679,"Goodwin, Mrs. Frederick (Augusta Tyler)",43.0,female,3,CA 2144,1,6,True,True,True,True
+Mother,79,"Caldwell, Master. Alden Gates",0.83,male,2,248738,0,2,324,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",22.0,female,2,248738,1,1,True,True,True,True
+Mother,87,"Ford, Mr. William Neal",16.0,male,3,W./C. 6608,1,3,737,"Ford, Mrs. Edward (Margaret Ann Watson)",48.0,female,3,W./C. 6608,1,3,True,True,True,True
+Mother,120,"Andersson, Miss. Ellis Anna Maria",2.0,female,3,347082,4,2,611,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",39.0,female,3,347082,1,5,True,True,True,True
+Mother,148,"Ford, Miss. Robina Maggie ""Ruby""",9.0,female,3,W./C. 6608,2,2,737,"Ford, Mrs. Edward (Margaret Ann Watson)",48.0,female,3,W./C. 6608,1,3,True,True,True,True
+Mother,165,"Panula, Master. Eino Viljami",1.0,male,3,3101295,4,1,639,"Panula, Mrs. Juha (Maria Emilia Ojala)",41.0,female,3,3101295,0,5,True,True,True,True
+Mother,166,"Goldsmith, Master. Frank John William ""Frankie""",9.0,male,3,363291,0,2,329,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",31.0,female,3,363291,1,1,True,True,True,True
+Mother,172,"Rice, Master. Arthur",4.0,male,3,382652,4,1,886,"Rice, Mrs. William (Margaret Norton)",39.0,female,3,382652,0,5,True,True,True,True
+Mother,184,"Becker, Master. Richard F",1.0,male,2,230136,2,1,1070,"Becker, Mrs. Allen Oliver (Nellie E Baumgardner)",36.0,female,2,230136,0,3,True,True,True,False
+Mother,185,"Kink-Heilmann, Miss. Luise Gretchen",4.0,female,3,315153,0,2,1057,"Kink-Heilmann, Mrs. Anton (Luise Heilmann)",26.0,female,3,315153,1,1,True,True,True,False
+Mother,206,"Strom, Miss. Telma Matilda",2.0,female,3,347054,0,1,252,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",29.0,female,3,347054,1,1,True,True,False,True
+Mother,238,"Collyer, Miss. Marjorie ""Lottie""",8.0,female,2,C.A. 31921,0,2,802,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",31.0,female,2,C.A. 31921,1,1,True,True,True,True
+Mother,267,"Panula, Mr. Ernesti Arvid",16.0,male,3,3101295,4,1,639,"Panula, Mrs. Juha (Maria Emilia Ojala)",41.0,female,3,3101295,0,5,True,True,True,True
+Mother,279,"Rice, Master. Eric",7.0,male,3,382652,4,1,886,"Rice, Mrs. William (Margaret Norton)",39.0,female,3,382652,0,5,True,True,True,True
+Mother,298,"Allison, Miss. Helen Loraine",2.0,female,1,113781,1,2,499,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",25.0,female,1,113781,1,2,True,True,True,True
+Mother,306,"Allison, Master. Hudson Trevor",0.92,male,1,113781,1,2,499,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",25.0,female,1,113781,1,2,True,True,True,True
+Mother,330,"Hippach, Miss. Jean Gertrude",16.0,female,1,111361,0,1,524,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",44.0,female,1,111361,0,1,True,True,True,True
+Mother,349,"Coutts, Master. William Loch ""William""",3.0,male,3,C.A. 37671,1,1,941,"Coutts, Mrs. William (Winnie Minnie"" Treanor)""",36.0,female,3,C.A. 37671,0,2,True,True,True,False
+Mother,375,"Palsson, Miss. Stina Viola",3.0,female,3,349909,3,1,568,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",29.0,female,3,349909,0,4,True,True,True,True
+Mother,382,"Nakid, Miss. Maria (""Mary"")",1.0,female,3,2653,0,2,1225,"Nakid, Mrs. Said (Waika Mary"" Mowad)""",19.0,female,3,2653,1,1,True,True,True,False
+Mother,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,679,"Goodwin, Mrs. Frederick (Augusta Tyler)",43.0,female,3,CA 2144,1,6,True,True,True,True
+Mother,408,"Richards, Master. William Rowe",3.0,male,2,29106,1,1,438,"Richards, Mrs. Sidney (Emily Hocking)",24.0,female,2,29106,2,3,True,True,False,True
+Mother,420,"Van Impe, Miss. Catharina",10.0,female,3,345773,0,2,800,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",30.0,female,3,345773,1,1,True,True,True,True
+Mother,436,"Carter, Miss. Lucile Polk",14.0,female,1,113760,1,2,764,"Carter, Mrs. William Ernest (Lucile Polk)",36.0,female,1,113760,1,2,True,True,True,True
+Mother,446,"Dodge, Master. Washington",4.0,male,1,33638,0,2,1266,"Dodge, Mrs. Washington (Ruth Vidaver)",54.0,female,1,33638,1,1,True,True,True,False
+Mother,449,"Baclini, Miss. Marie Catherine",5.0,female,3,2666,2,1,859,"Baclini, Mrs. Solomon (Latifa Qurban)",24.0,female,3,2666,0,3,True,True,True,True
+Mother,470,"Baclini, Miss. Helene Barbara",0.75,female,3,2666,2,1,859,"Baclini, Mrs. Solomon (Latifa Qurban)",24.0,female,3,2666,0,3,True,True,True,True
+Mother,480,"Hirvonen, Miss. Hildur E",2.0,female,3,3101298,0,1,896,"Hirvonen, Mrs. Alexander (Helga E Lindqvist)",22.0,female,3,3101298,1,1,True,True,False,False
+Mother,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,679,"Goodwin, Mrs. Frederick (Augusta Tyler)",43.0,female,3,CA 2144,1,6,True,True,True,True
+Mother,490,"Coutts, Master. Eden Leslie ""Neville""",9.0,male,3,C.A. 37671,1,1,941,"Coutts, Mrs. William (Winnie Minnie"" Treanor)""",36.0,female,3,C.A. 37671,0,2,True,True,True,False
+Mother,542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,3,347082,4,2,611,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",39.0,female,3,347082,1,5,True,True,True,True
+Mother,543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,3,347082,4,2,611,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",39.0,female,3,347082,1,5,True,True,True,True
+Mother,550,"Davies, Master. John Morgan Jr",8.0,male,2,C.A. 33112,1,1,1222,"Davies, Mrs. John Morgan (Elizabeth Agnes Mary White) ",48.0,female,2,C.A. 33112,0,2,True,True,True,False
+Mother,551,"Thayer, Mr. John Borland Jr",17.0,male,1,17421,0,2,582,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",39.0,female,1,17421,1,1,True,True,True,True
+Mother,619,"Becker, Miss. Marion Louise",4.0,female,2,230136,2,1,1070,"Becker, Mrs. Allen Oliver (Nellie E Baumgardner)",36.0,female,2,230136,0,3,True,True,True,False
+Mother,645,"Baclini, Miss. Eugenie",0.75,female,3,2666,2,1,859,"Baclini, Mrs. Solomon (Latifa Qurban)",24.0,female,3,2666,0,3,True,True,True,True
+Mother,751,"Wells, Miss. Joan",4.0,female,2,29103,1,1,1154,"Wells, Mrs. Arthur Henry (Addie"" Dart Trevaskis)""",29.0,female,2,29103,0,2,True,True,True,False
+Mother,752,"Moor, Master. Meier",6.0,male,3,392096,0,1,824,"Moor, Mrs. (Beila)",27.0,female,3,392096,0,1,True,True,True,True
+Mother,788,"Rice, Master. George Hugh",8.0,male,3,382652,4,1,886,"Rice, Mrs. William (Margaret Norton)",39.0,female,3,382652,0,5,True,True,True,True
+Mother,789,"Dean, Master. Bertram Vere",1.0,male,3,C.A. 2315,1,2,924,"Dean, Mrs. Bertram (Eva Georgetta Light)",33.0,female,3,C.A. 2315,1,2,True,True,True,False
+Mother,828,"Mallet, Master. Andre",1.0,male,2,S.C./PARIS 2079,0,2,1253,"Mallet, Mrs. Albert (Antoinette Magnin)",24.0,female,2,S.C./PARIS 2079,1,1,True,True,True,False
+Mother,854,"Lines, Miss. Mary Conover",16.0,female,1,PC 17592,0,1,1283,"Lines, Mrs. Ernest H (Elizabeth Lindsey James)",51.0,female,1,PC 17592,0,1,True,True,True,False
+Mother,981,"Wells, Master. Ralph Lester",2.0,male,2,29103,1,1,1154,"Wells, Mrs. Arthur Henry (Addie"" Dart Trevaskis)""",29.0,female,2,29103,0,2,True,True,True,False
+Father,44,"Laroche, Miss. Simonne Marie Anne Andree",3.0,female,2,SC/Paris 2123,1,2,686,"Laroche, Mr. Joseph Philippe Lemercier",25.0,male,2,SC/Paris 2123,1,2,True,True,True,True
+Father,59,"West, Miss. Constance Mirium",5.0,female,2,C.A. 34651,1,2,451,"West, Mr. Edwy Arthur",36.0,male,2,C.A. 34651,1,2,True,True,True,True
+Father,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,1031,"Goodwin, Mr. Charles Frederick",40.0,male,3,CA 2144,1,6,True,True,True,False
+Father,64,"Skoog, Master. Harald",4.0,male,3,347088,3,2,361,"Skoog, Mr. Wilhelm",40.0,male,3,347088,1,4,True,True,True,True
+Father,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,1031,"Goodwin, Mr. Charles Frederick",40.0,male,3,CA 2144,1,6,True,True,True,False
+Father,79,"Caldwell, Master. Alden Gates",0.83,male,2,248738,0,2,899,"Caldwell, Mr. Albert Francis",26.0,male,2,248738,1,1,True,True,True,False
+Father,166,"Goldsmith, Master. Frank John William ""Frankie""",9.0,male,3,363291,0,2,549,"Goldsmith, Mr. Frank John",33.0,male,3,363291,1,1,True,True,True,True
+Father,183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,3,347077,4,2,1066,"Asplund, Mr. Carl Oscar Vilhelm Gustafsson",40.0,male,3,347077,1,5,True,True,True,False
+Father,185,"Kink-Heilmann, Miss. Luise Gretchen",4.0,female,3,315153,0,2,1286,"Kink-Heilmann, Mr. Anton",29.0,male,3,315153,3,1,True,True,False,False
+Father,234,"Asplund, Miss. Lillian Gertrud",5.0,female,3,347077,4,2,1066,"Asplund, Mr. Carl Oscar Vilhelm Gustafsson",40.0,male,3,347077,1,5,True,True,True,False
+Father,238,"Collyer, Miss. Marjorie ""Lottie""",8.0,female,2,C.A. 31921,0,2,638,"Collyer, Mr. Harvey",31.0,male,2,C.A. 31921,1,1,True,True,True,True
+Father,262,"Asplund, Master. Edvin Rojj Felix",3.0,male,3,347077,4,2,1066,"Asplund, Mr. Carl Oscar Vilhelm Gustafsson",40.0,male,3,347077,1,5,True,True,True,False
+Father,298,"Allison, Miss. Helen Loraine",2.0,female,1,113781,1,2,1198,"Allison, Mr. Hudson Joshua Creighton",30.0,male,1,113781,1,2,True,True,True,False
+Father,306,"Allison, Master. Hudson Trevor",0.92,male,1,113781,1,2,1198,"Allison, Mr. Hudson Joshua Creighton",30.0,male,1,113781,1,2,True,True,True,False
+Father,382,"Nakid, Miss. Maria (""Mary"")",1.0,female,3,2653,0,2,623,"Nakid, Mr. Sahid",20.0,male,3,2653,1,1,True,True,True,True
+Father,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,1031,"Goodwin, Mr. Charles Frederick",40.0,male,3,CA 2144,1,6,True,True,True,False
+Father,420,"Van Impe, Miss. Catharina",10.0,female,3,345773,0,2,596,"Van Impe, Mr. Jean Baptiste",36.0,male,3,345773,1,1,True,True,True,True
+Father,446,"Dodge, Master. Washington",4.0,male,1,33638,0,2,1185,"Dodge, Dr. Washington",53.0,male,1,33638,1,1,True,True,True,False
+Father,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,1031,"Goodwin, Mr. Charles Frederick",40.0,male,3,CA 2144,1,6,True,True,True,False
+Father,551,"Thayer, Mr. John Borland Jr",17.0,male,1,17421,0,2,699,"Thayer, Mr. John Borland",49.0,male,1,17421,1,1,True,True,True,True
+Father,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,1031,"Goodwin, Mr. Charles Frederick",40.0,male,3,CA 2144,1,6,True,True,True,False
+Father,692,"Karun, Miss. Manca",4.0,female,3,349256,0,1,932,"Karun, Mr. Franz",39.0,male,3,349256,0,1,True,True,True,False
+Father,721,"Harper, Miss. Annie Jessie ""Nina""",6.0,female,2,248727,0,1,849,"Harper, Rev. John",28.0,male,2,248727,0,1,True,True,True,True
+Father,956,"Ryerson, Master. John Borie",13.0,male,1,PC 17608,2,2,1034,"Ryerson, Mr. Arthur Larned",61.0,male,1,PC 17608,1,3,True,True,True,False
+Father,1046,"Asplund, Master. Filip Oscar",13.0,male,3,347077,4,2,1066,"Asplund, Mr. Carl Oscar Vilhelm Gustafsson",40.0,male,3,347077,1,5,True,True,True,False
+Father,1086,"Drew, Master. Marshall Brines",8.0,male,2,28220,0,2,1139,"Drew, Mr. James Vivian",42.0,male,2,28220,1,1,True,True,True,False
+Father,1088,"Spedden, Master. Robert Douglas",6.0,male,1,16966,0,2,1134,"Spedden, Mr. Frederic Oakley",45.0,male,1,16966,1,1,True,True,True,False
+Sibling,8,"Palsson, Master. Gosta Leonard",2.0,male,3,349909,3,1,25,"Palsson, Miss. Torborg Danira",8.0,female,3,349909,3,1,True,True,True,True
+Sibling,8,"Palsson, Master. Gosta Leonard",2.0,male,3,349909,3,1,375,"Palsson, Miss. Stina Viola",3.0,female,3,349909,3,1,True,True,True,True
+Sibling,8,"Palsson, Master. Gosta Leonard",2.0,male,3,349909,3,1,1281,"Palsson, Master. Paul Folke",6.0,male,3,349909,3,1,True,True,True,False
+Sibling,11,"Sandstrom, Miss. Marguerite Rut",4.0,female,3,PP 9549,1,1,1009,"Sandstrom, Miss. Beatrice Irene",1.0,female,3,PP 9549,1,1,True,True,True,False
+Sibling,17,"Rice, Master. Eugene",2.0,male,3,382652,4,1,172,"Rice, Master. Arthur",4.0,male,3,382652,4,1,True,True,True,True
+Sibling,17,"Rice, Master. Eugene",2.0,male,3,382652,4,1,279,"Rice, Master. Eric",7.0,male,3,382652,4,1,True,True,True,True
+Sibling,17,"Rice, Master. Eugene",2.0,male,3,382652,4,1,788,"Rice, Master. George Hugh",8.0,male,3,382652,4,1,True,True,True,True
+Sibling,17,"Rice, Master. Eugene",2.0,male,3,382652,4,1,947,"Rice, Master. Albert",10.0,male,3,382652,4,1,True,True,True,False
+Sibling,25,"Palsson, Miss. Torborg Danira",8.0,female,3,349909,3,1,375,"Palsson, Miss. Stina Viola",3.0,female,3,349909,3,1,True,True,True,True
+Sibling,25,"Palsson, Miss. Torborg Danira",8.0,female,3,349909,3,1,1281,"Palsson, Master. Paul Folke",6.0,male,3,349909,3,1,True,True,True,False
+Sibling,44,"Laroche, Miss. Simonne Marie Anne Andree",3.0,female,2,SC/Paris 2123,1,2,1188,"Laroche, Miss. Louise",1.0,female,2,SC/Paris 2123,1,2,True,True,True,False
+Sibling,51,"Panula, Master. Juha Niilo",7.0,male,3,3101295,4,1,165,"Panula, Master. Eino Viljami",1.0,male,3,3101295,4,1,True,True,True,True
+Sibling,51,"Panula, Master. Juha Niilo",7.0,male,3,3101295,4,1,267,"Panula, Mr. Ernesti Arvid",16.0,male,3,3101295,4,1,True,True,True,True
+Sibling,51,"Panula, Master. Juha Niilo",7.0,male,3,3101295,4,1,687,"Panula, Mr. Jaako Arnold",14.0,male,3,3101295,4,1,True,True,True,True
+Sibling,51,"Panula, Master. Juha Niilo",7.0,male,3,3101295,4,1,825,"Panula, Master. Urho Abraham",2.0,male,3,3101295,4,1,True,True,True,True
+Sibling,59,"West, Miss. Constance Mirium",5.0,female,2,C.A. 34651,1,2,1142,"West, Miss. Barbara J",0.92,female,2,C.A. 34651,1,2,True,True,True,False
+Sibling,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,True,True,True,True
+Sibling,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,60,"Goodwin, Master. William Frederick",11.0,male,3,CA 2144,5,2,1032,"Goodwin, Miss. Jessie Allis",10.0,female,3,CA 2144,5,2,True,True,True,False
+Sibling,64,"Skoog, Master. Harald",4.0,male,3,347088,3,2,635,"Skoog, Miss. Mabel",9.0,female,3,347088,3,2,True,True,True,True
+Sibling,64,"Skoog, Master. Harald",4.0,male,3,347088,3,2,643,"Skoog, Miss. Margit Elizabeth",2.0,female,3,347088,3,2,True,True,True,True
+Sibling,64,"Skoog, Master. Harald",4.0,male,3,347088,3,2,820,"Skoog, Master. Karl Thorsten",10.0,male,3,347088,3,2,True,True,True,True
+Sibling,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,72,"Goodwin, Miss. Lillian Amy",16.0,female,3,CA 2144,5,2,1032,"Goodwin, Miss. Jessie Allis",10.0,female,3,CA 2144,5,2,True,True,True,False
+Sibling,87,"Ford, Mr. William Neal",16.0,male,3,W./C. 6608,1,3,148,"Ford, Miss. Robina Maggie ""Ruby""",9.0,female,3,W./C. 6608,2,2,True,True,True,True
+Sibling,120,"Andersson, Miss. Ellis Anna Maria",2.0,female,3,347082,4,2,542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,3,347082,4,2,True,True,True,True
+Sibling,120,"Andersson, Miss. Ellis Anna Maria",2.0,female,3,347082,4,2,543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,3,347082,4,2,True,True,True,True
+Sibling,120,"Andersson, Miss. Ellis Anna Maria",2.0,female,3,347082,4,2,814,"Andersson, Miss. Ebba Iris Alfrida",6.0,female,3,347082,4,2,True,True,True,True
+Sibling,120,"Andersson, Miss. Ellis Anna Maria",2.0,female,3,347082,4,2,851,"Andersson, Master. Sigvard Harald Elias",4.0,male,3,347082,4,2,True,True,True,True
+Sibling,165,"Panula, Master. Eino Viljami",1.0,male,3,3101295,4,1,267,"Panula, Mr. Ernesti Arvid",16.0,male,3,3101295,4,1,True,True,True,True
+Sibling,165,"Panula, Master. Eino Viljami",1.0,male,3,3101295,4,1,687,"Panula, Mr. Jaako Arnold",14.0,male,3,3101295,4,1,True,True,True,True
+Sibling,165,"Panula, Master. Eino Viljami",1.0,male,3,3101295,4,1,825,"Panula, Master. Urho Abraham",2.0,male,3,3101295,4,1,True,True,True,True
+Sibling,172,"Rice, Master. Arthur",4.0,male,3,382652,4,1,279,"Rice, Master. Eric",7.0,male,3,382652,4,1,True,True,True,True
+Sibling,172,"Rice, Master. Arthur",4.0,male,3,382652,4,1,788,"Rice, Master. George Hugh",8.0,male,3,382652,4,1,True,True,True,True
+Sibling,172,"Rice, Master. Arthur",4.0,male,3,382652,4,1,947,"Rice, Master. Albert",10.0,male,3,382652,4,1,True,True,True,False
+Sibling,173,"Johnson, Miss. Eleanor Ileen",1.0,female,3,347742,1,1,870,"Johnson, Master. Harold Theodor",4.0,male,3,347742,1,1,True,True,True,True
+Sibling,183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,3,347077,4,2,234,"Asplund, Miss. Lillian Gertrud",5.0,female,3,347077,4,2,True,True,True,True
+Sibling,183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,3,347077,4,2,262,"Asplund, Master. Edvin Rojj Felix",3.0,male,3,347077,4,2,True,True,True,True
+Sibling,183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,3,347077,4,2,1046,"Asplund, Master. Filip Oscar",13.0,male,3,347077,4,2,True,True,True,False
+Sibling,183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,3,347077,4,2,1271,"Asplund, Master. Carl Edgar",5.0,male,3,347077,4,2,True,True,True,False
+Sibling,184,"Becker, Master. Richard F",1.0,male,2,230136,2,1,619,"Becker, Miss. Marion Louise",4.0,female,2,230136,2,1,True,True,True,True
+Sibling,184,"Becker, Master. Richard F",1.0,male,2,230136,2,1,1218,"Becker, Miss. Ruth Elizabeth",12.0,female,2,230136,2,1,True,True,True,False
+Sibling,194,"Navratil, Master. Michel M",3.0,male,2,230080,1,1,341,"Navratil, Master. Edmond Roger",2.0,male,2,230080,1,1,True,True,True,True
+Sibling,234,"Asplund, Miss. Lillian Gertrud",5.0,female,3,347077,4,2,262,"Asplund, Master. Edvin Rojj Felix",3.0,male,3,347077,4,2,True,True,True,True
+Sibling,234,"Asplund, Miss. Lillian Gertrud",5.0,female,3,347077,4,2,1046,"Asplund, Master. Filip Oscar",13.0,male,3,347077,4,2,True,True,True,False
+Sibling,234,"Asplund, Miss. Lillian Gertrud",5.0,female,3,347077,4,2,1271,"Asplund, Master. Carl Edgar",5.0,male,3,347077,4,2,True,True,True,False
+Sibling,262,"Asplund, Master. Edvin Rojj Felix",3.0,male,3,347077,4,2,1046,"Asplund, Master. Filip Oscar",13.0,male,3,347077,4,2,True,True,True,False
+Sibling,262,"Asplund, Master. Edvin Rojj Felix",3.0,male,3,347077,4,2,1271,"Asplund, Master. Carl Edgar",5.0,male,3,347077,4,2,True,True,True,False
+Sibling,267,"Panula, Mr. Ernesti Arvid",16.0,male,3,3101295,4,1,687,"Panula, Mr. Jaako Arnold",14.0,male,3,3101295,4,1,True,True,True,True
+Sibling,267,"Panula, Mr. Ernesti Arvid",16.0,male,3,3101295,4,1,825,"Panula, Master. Urho Abraham",2.0,male,3,3101295,4,1,True,True,True,True
+Sibling,279,"Rice, Master. Eric",7.0,male,3,382652,4,1,788,"Rice, Master. George Hugh",8.0,male,3,382652,4,1,True,True,True,True
+Sibling,279,"Rice, Master. Eric",7.0,male,3,382652,4,1,947,"Rice, Master. Albert",10.0,male,3,382652,4,1,True,True,True,False
+Sibling,298,"Allison, Miss. Helen Loraine",2.0,female,1,113781,1,2,306,"Allison, Master. Hudson Trevor",0.92,male,1,113781,1,2,True,True,True,True
+Sibling,349,"Coutts, Master. William Loch ""William""",3.0,male,3,C.A. 37671,1,1,490,"Coutts, Master. Eden Leslie ""Neville""",9.0,male,3,C.A. 37671,1,1,True,True,True,True
+Sibling,375,"Palsson, Miss. Stina Viola",3.0,female,3,349909,3,1,1281,"Palsson, Master. Paul Folke",6.0,male,3,349909,3,1,True,True,True,False
+Sibling,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,387,"Goodwin, Master. Sidney Leonard",1.0,male,3,CA 2144,5,2,1032,"Goodwin, Miss. Jessie Allis",10.0,female,3,CA 2144,5,2,True,True,True,False
+Sibling,408,"Richards, Master. William Rowe",3.0,male,2,29106,1,1,832,"Richards, Master. George Sibley",0.83,male,2,29106,1,1,True,True,True,True
+Sibling,436,"Carter, Miss. Lucile Polk",14.0,female,1,113760,1,2,803,"Carter, Master. William Thornton II",11.0,male,1,113760,1,2,True,True,True,True
+Sibling,449,"Baclini, Miss. Marie Catherine",5.0,female,3,2666,2,1,470,"Baclini, Miss. Helene Barbara",0.75,female,3,2666,2,1,True,True,True,True
+Sibling,449,"Baclini, Miss. Marie Catherine",5.0,female,3,2666,2,1,645,"Baclini, Miss. Eugenie",0.75,female,3,2666,2,1,True,True,True,True
+Sibling,470,"Baclini, Miss. Helene Barbara",0.75,female,3,2666,2,1,645,"Baclini, Miss. Eugenie",0.75,female,3,2666,2,1,True,True,True,True
+Sibling,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,True,True,True,True
+Sibling,481,"Goodwin, Master. Harold Victor",9.0,male,3,CA 2144,5,2,1032,"Goodwin, Miss. Jessie Allis",10.0,female,3,CA 2144,5,2,True,True,True,False
+Sibling,531,"Quick, Miss. Phyllis May",2.0,female,2,26360,1,1,1095,"Quick, Miss. Winifred Vera",8.0,female,2,26360,1,1,True,True,True,False
+Sibling,542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,3,347082,4,2,543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,3,347082,4,2,True,True,True,True
+Sibling,542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,3,347082,4,2,814,"Andersson, Miss. Ebba Iris Alfrida",6.0,female,3,347082,4,2,True,True,True,True
+Sibling,542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,3,347082,4,2,851,"Andersson, Master. Sigvard Harald Elias",4.0,male,3,347082,4,2,True,True,True,True
+Sibling,543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,3,347082,4,2,814,"Andersson, Miss. Ebba Iris Alfrida",6.0,female,3,347082,4,2,True,True,True,True
+Sibling,543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,3,347082,4,2,851,"Andersson, Master. Sigvard Harald Elias",4.0,male,3,347082,4,2,True,True,True,True
+Sibling,619,"Becker, Miss. Marion Louise",4.0,female,2,230136,2,1,1218,"Becker, Miss. Ruth Elizabeth",12.0,female,2,230136,2,1,True,True,True,False
+Sibling,635,"Skoog, Miss. Mabel",9.0,female,3,347088,3,2,643,"Skoog, Miss. Margit Elizabeth",2.0,female,3,347088,3,2,True,True,True,True
+Sibling,635,"Skoog, Miss. Mabel",9.0,female,3,347088,3,2,820,"Skoog, Master. Karl Thorsten",10.0,male,3,347088,3,2,True,True,True,True
+Sibling,643,"Skoog, Miss. Margit Elizabeth",2.0,female,3,347088,3,2,820,"Skoog, Master. Karl Thorsten",10.0,male,3,347088,3,2,True,True,True,True
+Sibling,684,"Goodwin, Mr. Charles Edward",14.0,male,3,CA 2144,5,2,1032,"Goodwin, Miss. Jessie Allis",10.0,female,3,CA 2144,5,2,True,True,True,False
+Sibling,687,"Panula, Mr. Jaako Arnold",14.0,male,3,3101295,4,1,825,"Panula, Master. Urho Abraham",2.0,male,3,3101295,4,1,True,True,True,True
+Sibling,751,"Wells, Miss. Joan",4.0,female,2,29103,1,1,981,"Wells, Master. Ralph Lester",2.0,male,2,29103,1,1,True,True,True,False
+Sibling,788,"Rice, Master. George Hugh",8.0,male,3,382652,4,1,947,"Rice, Master. Albert",10.0,male,3,382652,4,1,True,True,True,False
+Sibling,789,"Dean, Master. Bertram Vere",1.0,male,3,C.A. 2315,1,2,1246,"Dean, Miss. Elizabeth Gladys Millvina""""",0.17,female,3,C.A. 2315,1,2,True,True,True,False
+Sibling,814,"Andersson, Miss. Ebba Iris Alfrida",6.0,female,3,347082,4,2,851,"Andersson, Master. Sigvard Harald Elias",4.0,male,3,347082,4,2,True,True,True,True
+Sibling,1046,"Asplund, Master. Filip Oscar",13.0,male,3,347077,4,2,1271,"Asplund, Master. Carl Edgar",5.0,male,3,347077,4,2,True,True,True,False
+Sibling,1053,"Touma, Master. Georges Youssef",7.0,male,3,2650,1,1,1175,"Touma, Miss. Maria Youssef",9.0,female,3,2650,1,1,True,True,True,False
+Sibling,1173,"Peacock, Master. Alfred Edward",0.75,male,3,SOTON/O.Q. 3101315,1,1,1301,"Peacock, Miss. Treasteall",3.0,female,3,SOTON/O.Q. 3101315,1,1,True,True,True,False

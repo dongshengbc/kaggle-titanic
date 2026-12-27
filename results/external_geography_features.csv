@@ -1,0 +1,1310 @@
+HomeRegion,DestinationRegion,SameCity,RoutePeers,PassengerId
+Britain,Canada,different,shared,1
+US,New York State,same,shared,2
+Finland,New York State,different,solo ticket,3
+US,US,same,solo ticket,4
+Britain,New York State,different,shared,5
+Ireland,New York State,different,shared,6
+US,US,same,solo ticket,7
+Sweden,US,different,solo ticket,8
+US,US,same,solo ticket,9
+Ottoman Empire,US,different,solo ticket,10
+Sweden,US,different,solo ticket,11
+US,US,same,shared,12
+Britain,New York State,different,solo ticket,13
+Sweden,Canada,different,solo ticket,14
+Sweden,US,different,shared,15
+British India,US,different,solo ticket,16
+Ireland,US,different,solo ticket,17
+Britain,US,different,solo ticket,18
+Belgium,US,different,solo ticket,19
+Lebanon,US,different,solo ticket,20
+Britain,Canada,different,solo ticket,21
+Britain,Canada,different,shared,22
+Ireland,US,different,solo ticket,23
+US,US,same,solo ticket,24
+Sweden,US,different,solo ticket,25
+Sweden,US,different,solo ticket,26
+Lebanon,New York State,different,solo ticket,27
+Canada,Canada,same,shared,28
+Ireland,New York State,different,shared,29
+Bulgaria,US,unknown,unknown,30
+Mexico,Mexico,same,solo ticket,31
+US,New York State,same,shared,32
+Ireland,US,different,solo ticket,33
+Channel Islands,US,different,solo ticket,34
+US,New York State,same,shared,35
+US,New York State,same,shared,36
+Lebanon,US,different,solo ticket,37
+Britain,New York State,different,solo ticket,38
+Belgium,US,different,shared,39
+Lebanon,US,different,solo ticket,40
+Sweden,US,different,solo ticket,41
+Britain,US,different,solo ticket,42
+Bulgaria,US,different,solo ticket,43
+France,Haiti,different,solo ticket,44
+Ireland,New York State,different,shared,45
+Britain,New York State,different,solo ticket,46
+Ireland,New York State,different,solo ticket,47
+Ireland,US,different,solo ticket,48
+Lebanon,US,different,shared,49
+Switzerland,US,different,solo ticket,50
+Finland,US,different,solo ticket,51
+Britain,New York State,different,solo ticket,52
+US,New York State,same,shared,53
+Britain,US,different,solo ticket,54
+US,US,same,solo ticket,55
+Britain,New York State,different,shared,56
+Channel Islands,US,different,solo ticket,57
+Lebanon,Canada,different,shared,58
+Britain,US,different,solo ticket,59
+Britain,New York State,different,solo ticket,60
+Turkey,Canada,different,shared,61
+US,New York State,same,shared,62
+US,New York State,same,shared,63
+Sweden,US,different,solo ticket,64
+US,US,different,solo ticket,65
+Lebanon,US,different,solo ticket,66
+US,US,same,shared,67
+Britain,US,different,solo ticket,68
+Finland,New York State,different,solo ticket,69
+Switzerland,US,different,shared,70
+Britain,US,different,shared,71
+Britain,New York State,different,solo ticket,72
+Britain,Canada,different,solo ticket,73
+Greece,New York State,different,solo ticket,74
+China,New York State,different,solo ticket,75
+Norway,US,different,solo ticket,76
+Bulgaria,US,different,shared,77
+Britain,New York State,different,shared,78
+Siam,US,different,solo ticket,79
+US,New York State,different,shared,80
+Belgium,US,different,solo ticket,81
+Belgium,US,different,shared,82
+Ireland,US,different,solo ticket,83
+Uruguay,Uruguay,same,solo ticket,84
+Channel Islands,US,different,solo ticket,85
+Finland,New York State,different,solo ticket,86
+Britain,US,different,solo ticket,87
+Britain,New York State,different,shared,88
+Canada,Canada,same,shared,89
+Italy,New York State,different,solo ticket,90
+Britain,New York State,different,shared,91
+Sweden,US,different,solo ticket,92
+US,US,same,solo ticket,93
+Britain,US,different,solo ticket,94
+Britain,US,different,solo ticket,95
+Britain,US,different,solo ticket,96
+US,New York State,same,shared,97
+US,New York State,same,shared,98
+Britain,New York State,different,shared,99
+Russian Empire,New York State,different,solo ticket,100
+Croatia,US,different,shared,101
+Bulgaria,US,different,solo ticket,102
+US,US,same,solo ticket,103
+Sweden,US,different,solo ticket,104
+Finland,New York State,different,shared,105
+Bulgaria,US,different,shared,106
+Norway,US,different,solo ticket,107
+Norway,New York State,different,shared,108
+Bosnia,US,different,shared,109
+Ireland,New York State,different,solo ticket,110
+US,US,same,solo ticket,111
+Syria,New York State,unknown,unknown,112
+Britain,New York State,different,solo ticket,113
+Finland,New York State,different,shared,114
+Lebanon,New York State,different,shared,115
+Finland,New York State,different,solo ticket,116
+Ireland,New York State,different,solo ticket,117
+Britain,US,different,solo ticket,118
+Canada,Canada,same,shared,119
+Sweden,Canada,different,solo ticket,120
+Britain,Canada,different,solo ticket,121
+Britain,US,different,solo ticket,122
+Ottoman Empire,US,different,solo ticket,123
+Britain,US,different,solo ticket,124
+US,US,same,solo ticket,125
+Lebanon,US,different,solo ticket,126
+Ireland,New York State,different,solo ticket,127
+Norway,New York State,different,shared,128
+Syria,US,different,solo ticket,129
+US,US,same,solo ticket,130
+Croatia,New York State,different,solo ticket,131
+Portugal,New York State,different,solo ticket,132
+Britain,New York State,different,shared,133
+Britain,Canada,different,solo ticket,134
+Britain,US,different,solo ticket,135
+France,Canada,different,shared,136
+US,New York State,same,shared,137
+US,US,same,solo ticket,138
+Sweden,US,different,solo ticket,139
+France,New York State,different,shared,140
+Lebanon,Canada,unknown,unknown,141
+Sweden,US,different,solo ticket,142
+Finland,US,different,solo ticket,143
+Ireland,US,different,solo ticket,144
+Argentina,US,different,solo ticket,145
+Britain,US,different,shared,146
+Sweden,US,different,solo ticket,147
+Britain,US,different,solo ticket,148
+France,New York State,different,solo ticket,149
+Britain,US,different,solo ticket,150
+US,US,same,solo ticket,151
+Britain,New York State,different,solo ticket,152
+Britain,US,different,solo ticket,153
+Britain,US,different,solo ticket,154
+Norway,Canada,different,solo ticket,155
+Switzerland,US,different,solo ticket,156
+Ireland,New York State,different,shared,157
+Britain,New York State,different,shared,158
+Croatia,New York State,different,solo ticket,159
+Britain,US,different,solo ticket,160
+Britain,US,different,solo ticket,161
+Britain,US,different,solo ticket,162
+Sweden,US,different,solo ticket,163
+Croatia,US,different,shared,164
+Finland,US,different,solo ticket,165
+Britain,US,different,shared,166
+Britain,New York State,different,solo ticket,167
+Sweden,US,different,solo ticket,168
+US,New York State,same,shared,169
+China,New York State,different,solo ticket,170
+US,New York State,same,shared,171
+Ireland,US,different,solo ticket,172
+US,US,same,solo ticket,173
+US,US,same,solo ticket,174
+France,New York State,different,solo ticket,175
+Sweden,New York State,different,shared,176
+France,US,different,solo ticket,177
+US,US,same,shared,178
+US,New York State,same,solo ticket,179
+US,New York State,different,shared,180
+Britain,US,different,solo ticket,181
+France,New York State,different,shared,182
+Sweden,US,different,solo ticket,183
+British India,US,different,solo ticket,184
+Switzerland,US,different,shared,185
+US,US,same,solo ticket,186
+Ireland,New York State,different,solo ticket,187
+US,New York State,same,shared,188
+Ireland,US,different,shared,189
+Croatia,US,different,solo ticket,190
+US,New York State,same,shared,191
+Britain,US,different,shared,192
+Denmark,US,different,shared,193
+France,New York State,different,solo ticket,194
+US,US,same,solo ticket,195
+US,New York State,same,shared,196
+Ireland,US,different,solo ticket,197
+Norway,New York State,different,shared,198
+Ireland,New York State,different,solo ticket,199
+France,Canada,different,shared,200
+Belgium,New York State,different,solo ticket,201
+Britain,US,different,solo ticket,202
+Finland,Canada,different,solo ticket,203
+Lebanon,US,different,shared,204
+Britain,New York State,different,shared,205
+US,US,same,solo ticket,206
+Finland,New York State,different,solo ticket,207
+US,US,same,solo ticket,208
+Ireland,New York State,different,solo ticket,209
+US,US,same,solo ticket,210
+Argentina,New York State,different,shared,211
+Britain,New York State,different,solo ticket,212
+Britain,Canada,different,solo ticket,213
+Denmark,US,different,solo ticket,214
+Ireland,US,different,solo ticket,215
+US,US,same,solo ticket,216
+Finland,New York State,different,solo ticket,217
+Britain,Canada,different,shared,218
+US,US,same,shared,219
+Britain,New York State,different,shared,220
+Britain,US,different,solo ticket,221
+US,US,same,solo ticket,222
+Britain,US,different,solo ticket,223
+Bulgaria,US,unknown,unknown,224
+US,US,different,solo ticket,225
+Finland,New York State,different,solo ticket,226
+Britain,New York State,different,solo ticket,227
+Britain,New York State,different,solo ticket,228
+Norway,US,different,solo ticket,229
+France,US,different,solo ticket,230
+US,New York State,same,shared,231
+Sweden,US,different,solo ticket,232
+Sweden,US,different,solo ticket,233
+Sweden,US,different,solo ticket,234
+Britain,New York State,different,shared,235
+Britain,US,different,shared,236
+Britain,US,different,solo ticket,237
+Britain,US,different,solo ticket,238
+Britain,US,different,shared,239
+US,US,same,shared,240
+Syria,New York State,unknown,unknown,241
+Ireland,US,different,solo ticket,242
+Britain,US,different,shared,243
+Finland,Canada,different,shared,244
+Canada,Canada,same,solo ticket,245
+US,US,same,solo ticket,246
+Sweden,New York State,different,solo ticket,247
+US,US,same,solo ticket,248
+US,New York State,same,shared,249
+Britain,New York State,different,shared,250
+Britain,New York State,different,shared,251
+US,US,same,solo ticket,252
+Britain,New York State,different,shared,253
+US,US,same,solo ticket,254
+Finland,US,different,solo ticket,255
+Lebanon,US,different,solo ticket,256
+US,New York State,same,shared,257
+Britain,Canada,different,solo ticket,258
+US,US,same,solo ticket,259
+US,US,same,solo ticket,260
+Ireland,US,different,solo ticket,261
+Sweden,US,different,solo ticket,262
+US,New York State,same,shared,263
+Britain,New York State,different,solo ticket,264
+Ireland,US,different,solo ticket,265
+Britain,New York State,different,solo ticket,266
+Finland,US,different,solo ticket,267
+Sweden,US,different,solo ticket,268
+US,US,same,shared,269
+US,New York State,same,shared,270
+US,US,same,shared,271
+Sweden,New York State,different,solo ticket,272
+Britain,US,different,solo ticket,273
+US,New York State,same,shared,274
+Ireland,New York State,different,solo ticket,275
+US,New York State,same,solo ticket,276
+Sweden,US,different,solo ticket,277
+Ireland,New York State,different,shared,278
+Ireland,US,different,solo ticket,279
+US,US,same,solo ticket,280
+Ireland,US,different,solo ticket,281
+Sweden,New York State,different,solo ticket,282
+Belgium,US,different,solo ticket,283
+Britain,US,different,solo ticket,284
+Britain,New York State,different,solo ticket,285
+Croatia,New York State,different,solo ticket,286
+Belgium,US,different,solo ticket,287
+Bulgaria,US,different,shared,288
+Japan,Japan,same,solo ticket,289
+Ireland,New York State,different,solo ticket,290
+Britain,New York State,different,shared,291
+US,US,same,solo ticket,292
+Canada,Canada,same,shared,293
+Switzerland,US,different,solo ticket,294
+Bulgaria,US,unknown,unknown,295
+US,US,same,shared,296
+Syria,Canada,different,shared,297
+Canada,Canada,same,shared,298
+Britain,New York State,different,solo ticket,299
+Canada,Canada,same,shared,300
+Ireland,US,different,solo ticket,301
+Ireland,New York State,different,solo ticket,302
+US,New York State,different,solo ticket,303
+Ireland,US,different,solo ticket,304
+Channel Islands,New York State,different,shared,305
+Canada,Canada,same,shared,306
+US,US,same,solo ticket,307
+Spain,New York State,different,solo ticket,308
+Russia,New York State,different,solo ticket,309
+Britain,New York State,different,shared,310
+US,New York State,same,shared,311
+US,New York State,same,solo ticket,312
+US,US,same,shared,313
+Croatia,US,different,shared,314
+Britain,Canada,different,solo ticket,315
+Sweden,US,different,solo ticket,316
+Russian Empire,New York State,different,solo ticket,317
+US,US,same,solo ticket,318
+US,US,same,shared,319
+US,New York State,same,solo ticket,320
+Britain,Canada,different,shared,321
+Bulgaria,US,unknown,unknown,322
+Canada,Canada,different,solo ticket,323
+Siam,US,different,solo ticket,324
+Britain,US,different,solo ticket,325
+US,New York State,same,shared,326
+Norway,US,different,solo ticket,327
+Britain,US,different,solo ticket,328
+Britain,US,different,shared,329
+US,US,same,shared,330
+Ireland,New York State,different,solo ticket,331
+Britain,Canada,different,solo ticket,332
+Canada,Canada,same,shared,333
+Belgium,US,different,shared,334
+Britain,New York State,different,shared,335
+Bulgaria,US,unknown,unknown,336
+Britain,New York State,different,solo ticket,337
+US,New York State,same,solo ticket,338
+Australia,US,different,solo ticket,339
+US,US,same,shared,340
+France,New York State,different,solo ticket,341
+Canada,Canada,same,shared,342
+Russian Empire,US,different,solo ticket,343
+Britain,Mexico,different,solo ticket,344
+US,New York State,same,shared,345
+Britain,Canada,different,shared,346
+Britain,US,different,solo ticket,347
+Unknown,Unknown,unknown,unknown,348
+Britain,New York State,different,shared,349
+Croatia,US,different,solo ticket,350
+Sweden,US,different,solo ticket,351
+Britain,US,different,solo ticket,352
+Lebanon,Canada,different,shared,353
+Switzerland,US,different,solo ticket,354
+Lebanon,New York State,different,solo ticket,355
+Belgium,New York State,different,solo ticket,356
+Britain,New York State,different,solo ticket,357
+British India,US,different,solo ticket,358
+Ireland,New York State,different,solo ticket,359
+Ireland,New York State,different,shared,360
+Sweden,US,different,solo ticket,361
+Italy,US,different,solo ticket,362
+Lebanon,Canada,different,shared,363
+Argentina,New York State,different,shared,364
+Ireland,US,different,solo ticket,365
+Sweden,New York State,different,solo ticket,366
+US,US,same,shared,367
+Lebanon,US,different,shared,368
+Ireland,US,different,solo ticket,369
+France,New York State,different,shared,370
+US,New York State,same,shared,371
+Finland,Canada,different,shared,372
+Britain,US,different,solo ticket,373
+US,New York State,same,shared,374
+Sweden,US,different,solo ticket,375
+US,New York State,same,shared,376
+Sweden,New York State,different,shared,377
+US,US,same,shared,378
+Lebanon,US,different,shared,379
+Sweden,US,different,solo ticket,380
+US,New York State,same,shared,381
+Lebanon,US,different,shared,382
+Finland,New York State,different,solo ticket,383
+US,New York State,same,shared,384
+Bulgaria,US,unknown,unknown,385
+Britain,Canada,different,solo ticket,386
+Britain,New York State,different,solo ticket,387
+Britain,US,different,solo ticket,388
+Ireland,US,different,solo ticket,389
+Switzerland,US,different,solo ticket,390
+US,US,same,shared,391
+Sweden,US,different,solo ticket,392
+Finland,New York State,different,shared,393
+US,US,same,solo ticket,394
+Sweden,US,different,solo ticket,395
+Sweden,US,different,solo ticket,396
+Sweden,US,different,solo ticket,397
+Channel Islands,New York State,different,solo ticket,398
+Canada,Canada,same,solo ticket,399
+US,US,same,solo ticket,400
+Finland,US,different,solo ticket,401
+Britain,US,different,solo ticket,402
+Finland,New York State,different,shared,403
+Finland,US,different,solo ticket,404
+Croatia,US,different,shared,405
+Britain,US,different,solo ticket,406
+Sweden,New York State,different,solo ticket,407
+Britain,US,different,shared,408
+Norway,New York State,different,solo ticket,409
+France,US,different,solo ticket,410
+Bulgaria,US,unknown,unknown,411
+Ireland,US,different,solo ticket,412
+US,US,same,solo ticket,413
+Ireland,New York State,different,shared,414
+Finland,US,different,solo ticket,415
+Britain,New York State,different,shared,416
+US,New York State,same,solo ticket,417
+Russian Empire,US,different,solo ticket,418
+Britain,US,different,solo ticket,419
+Belgium,US,different,solo ticket,420
+Bulgaria,US,unknown,unknown,421
+Ireland,New York State,different,solo ticket,422
+Germany,Canada,different,solo ticket,423
+Sweden,US,different,solo ticket,424
+Finland,US,different,solo ticket,425
+Britain,Canada,different,solo ticket,426
+Britain,US,different,solo ticket,427
+Britain,US,different,solo ticket,428
+Ireland,New York State,different,solo ticket,429
+Poland,US,different,solo ticket,430
+Sweden,US,different,solo ticket,431
+Britain,New York State,different,solo ticket,432
+Britain,New York State,different,solo ticket,433
+Finland,Canada,different,shared,434
+US,US,same,shared,435
+US,US,same,shared,436
+Britain,US,different,solo ticket,437
+Britain,US,different,shared,438
+Canada,Canada,same,shared,439
+Sweden,US,different,solo ticket,440
+Britain,Canada,different,solo ticket,441
+Belgium,US,different,shared,442
+Sweden,US,different,solo ticket,443
+Spain,New York State,different,solo ticket,444
+Norway,New York State,different,solo ticket,445
+US,US,same,solo ticket,446
+Britain,US,different,solo ticket,447
+US,New York State,same,shared,448
+Lebanon,New York State,different,solo ticket,449
+Canada,Canada,same,solo ticket,450
+Britain,US,different,solo ticket,451
+Norway,US,different,shared,452
+US,New York State,same,shared,453
+France,New York State,different,shared,454
+Britain,New York State,different,shared,455
+Croatia,US,different,solo ticket,456
+US,US,same,solo ticket,457
+US,US,same,shared,458
+US,US,same,shared,459
+Ireland,New York State,different,shared,460
+US,New York State,same,shared,461
+Britain,New York State,different,solo ticket,462
+Britain,Mexico,different,solo ticket,463
+Denmark,US,different,solo ticket,464
+Britain,New York State,different,shared,465
+Portugal,New York State,different,shared,466
+Ireland,New York State,different,shared,467
+Britain,New York State,different,solo ticket,468
+Ireland,New York State,different,solo ticket,469
+Lebanon,New York State,different,solo ticket,470
+US,US,same,solo ticket,471
+Croatia,US,different,shared,472
+Britain,US,different,solo ticket,473
+US,New York State,same,shared,474
+Finland,New York State,different,shared,475
+US,US,same,solo ticket,476
+US,US,same,solo ticket,477
+Britain,Canada,different,shared,478
+Sweden,US,different,solo ticket,479
+Finland,US,different,shared,480
+Britain,New York State,different,solo ticket,481
+Ireland,New York State,different,shared,482
+Britain,US,different,solo ticket,483
+Finland,US,different,solo ticket,484
+US,US,same,solo ticket,485
+France,US,different,solo ticket,486
+US,US,different,solo ticket,487
+US,New York State,same,solo ticket,488
+Britain,New York State,different,solo ticket,489
+Britain,New York State,different,shared,490
+Norway,US,different,shared,491
+South Africa,New York State,different,solo ticket,492
+Canada,Canada,same,shared,493
+Argentina,New York State,different,shared,494
+Britain,US,different,solo ticket,495
+Lebanon,US,different,solo ticket,496
+US,US,same,solo ticket,497
+Britain,New York State,different,solo ticket,498
+Canada,Canada,same,shared,499
+Sweden,New York State,different,shared,500
+Croatia,US,different,shared,501
+Ireland,US,different,solo ticket,502
+Ireland,New York State,different,solo ticket,503
+Finland,New York State,different,shared,504
+Canada,Canada,same,shared,505
+Spain,New York State,different,solo ticket,506
+Britain,US,different,solo ticket,507
+US,US,same,shared,508
+Norway,New York State,different,shared,509
+China,New York State,different,solo ticket,510
+Ireland,New York State,different,shared,511
+US,US,same,solo ticket,512
+US,US,same,shared,513
+US,New York State,same,shared,514
+Bulgaria,US,different,shared,515
+US,US,same,shared,516
+US,US,same,shared,517
+Ireland,New York State,different,solo ticket,518
+Britain,New York State,different,solo ticket,519
+Croatia,US,different,shared,520
+Canada,Canada,same,shared,521
+Slovenia,US,different,solo ticket,522
+Lebanon,US,different,shared,523
+US,US,same,shared,524
+Lebanon,New York State,different,solo ticket,525
+Ireland,New York State,different,solo ticket,526
+Britain,US,different,solo ticket,527
+US,New York State,same,shared,528
+US,US,same,solo ticket,529
+US,US,same,solo ticket,530
+Britain,US,different,solo ticket,531
+Lebanon,New York State,different,solo ticket,532
+Lebanon,Canada,different,shared,533
+Syria,US,different,solo ticket,534
+Croatia,US,different,shared,535
+Britain,Canada,different,solo ticket,536
+US,US,same,shared,537
+US,US,same,shared,538
+Britain,US,different,solo ticket,539
+Switzerland,New York State,different,shared,540
+US,US,same,shared,541
+Sweden,Canada,different,solo ticket,542
+Sweden,Canada,different,solo ticket,543
+US,New York State,same,shared,544
+US,US,same,shared,545
+Britain,New York State,different,solo ticket,546
+Britain,New York State,different,solo ticket,547
+Spain,Cuba,different,shared,548
+Britain,US,different,shared,549
+Britain,US,different,shared,550
+US,US,same,solo ticket,551
+Britain,New York State,different,shared,552
+Ireland,New York State,different,solo ticket,553
+Lebanon,US,different,solo ticket,554
+Sweden,US,different,solo ticket,555
+Canada,Canada,same,solo ticket,556
+Britain,New York State,different,shared,557
+Unknown,Unknown,unknown,unknown,558
+US,New York State,same,shared,559
+US,US,same,solo ticket,560
+Ireland,Canada,different,solo ticket,561
+Bosnia,US,different,shared,562
+Britain,US,different,solo ticket,563
+Britain,New York State,different,solo ticket,564
+Britain,New York State,different,solo ticket,565
+Britain,US,different,shared,566
+Bulgaria,US,different,shared,567
+Sweden,US,different,solo ticket,568
+Lebanon,US,different,solo ticket,569
+Sweden,US,different,solo ticket,570
+Britain,New York State,different,shared,571
+US,New York State,same,shared,572
+US,New York State,same,shared,573
+Ireland,New York State,different,solo ticket,574
+Britain,US,different,shared,575
+Britain,Canada,different,solo ticket,576
+Britain,New York State,different,solo ticket,577
+US,US,same,shared,578
+Syria,Canada,different,shared,579
+Finland,US,different,solo ticket,580
+Britain,Canada,different,shared,581
+US,US,same,solo ticket,582
+US,New York State,same,shared,583
+Canada,Canada,same,shared,584
+Unknown,New York State,unknown,unknown,585
+US,New York State,same,shared,586
+Britain,New York State,different,solo ticket,587
+Switzerland,New York State,different,shared,588
+Britain,US,different,solo ticket,589
+Britain,New York State,different,shared,590
+Finland,Canada,different,solo ticket,591
+France,US,different,solo ticket,592
+Britain,US,different,solo ticket,593
+Ireland,US,different,shared,594
+Britain,US,different,solo ticket,595
+Belgium,US,different,solo ticket,596
+Britain,US,different,solo ticket,597
+Britain,New York State,different,solo ticket,598
+Syria,Canada,different,shared,599
+Britain,New York State,different,shared,600
+Britain,Canada,different,shared,601
+Bulgaria,New York State,unknown,unknown,602
+US,US,same,shared,603
+Germany,New York State,unknown,unknown,604
+US,US,same,shared,605
+Sweden,US,different,solo ticket,606
+Croatia,US,different,solo ticket,607
+US,US,same,shared,608
+France,Haiti,different,solo ticket,609
+US,US,same,shared,610
+Sweden,Canada,different,solo ticket,611
+Portugal,New York State,different,shared,612
+Ireland,US,different,solo ticket,613
+Ireland,New York State,unknown,unknown,614
+Britain,New York State,different,solo ticket,615
+Britain,US,different,solo ticket,616
+Sweden,US,different,solo ticket,617
+US,US,same,solo ticket,618
+British India,US,different,solo ticket,619
+Channel Islands,US,different,shared,620
+Lebanon,US,unknown,unknown,621
+US,US,same,solo ticket,622
+Lebanon,US,different,shared,623
+Denmark,US,different,solo ticket,624
+Britain,New York State,different,solo ticket,625
+US,US,same,solo ticket,626
+Britain,Canada,different,solo ticket,627
+US,New York State,same,solo ticket,628
+Bulgaria,US,unknown,unknown,629
+Ireland,New York State,different,shared,630
+Britain,New York State,different,solo ticket,631
+Sweden,US,different,solo ticket,632
+Switzerland,New York State,different,shared,633
+Ireland,New York State,different,shared,634
+Sweden,US,different,solo ticket,635
+Britain,New York State,different,solo ticket,636
+Finland,New York State,different,solo ticket,637
+Britain,US,different,solo ticket,638
+Finland,US,different,solo ticket,639
+Britain,New York State,different,solo ticket,640
+Denmark,US,different,shared,641
+France,New York State,different,shared,642
+Sweden,US,different,solo ticket,643
+China,New York State,different,solo ticket,644
+Lebanon,New York State,different,solo ticket,645
+US,New York State,same,shared,646
+Croatia,US,different,shared,647
+Switzerland,New York State,different,shared,648
+Britain,New York State,different,solo ticket,649
+Britain,US,different,solo ticket,650
+Bulgaria,US,unknown,unknown,651
+Britain,New York State,different,shared,652
+Norway,US,different,solo ticket,653
+Ireland,New York State,different,shared,654
+Ireland,US,different,solo ticket,655
+Britain,Canada,different,solo ticket,656
+Bulgaria,US,unknown,unknown,657
+Ireland,US,different,shared,658
+Britain,US,different,shared,659
+US,US,same,solo ticket,660
+Britain,New York State,different,shared,661
+Lebanon,New York State,different,solo ticket,662
+Ireland,Canada,different,solo ticket,663
+Bulgaria,US,different,shared,664
+Finland,US,different,shared,665
+Britain,Canada,different,solo ticket,666
+Britain,New York State,different,solo ticket,667
+Norway,New York State,different,solo ticket,668
+Russia (Estonia?),New York State,different,solo ticket,669
+Britain,US,different,solo ticket,670
+South Africa,US,different,solo ticket,671
+Canada,Canada,same,shared,672
+Channel Islands,US,different,solo ticket,673
+Britain,New York State,different,shared,674
+Ireland,New York State,different,shared,675
+Sweden,US,different,solo ticket,676
+Britain,US,different,solo ticket,677
+Finland,US,different,solo ticket,678
+Britain,New York State,different,solo ticket,679
+US,US,same,solo ticket,680
+Ireland,New York State,different,shared,681
+Egypt,New York State,different,solo ticket,682
+Norway,US,different,solo ticket,683
+Britain,New York State,different,solo ticket,684
+South Africa,US,different,solo ticket,685
+France,Haiti,different,solo ticket,686
+Finland,US,different,solo ticket,687
+Croatia,New York State,different,solo ticket,688
+Sweden,New York State,different,shared,689
+US,US,same,shared,690
+Canada,Canada,same,solo ticket,691
+Slovenia,US,different,solo ticket,692
+China,New York State,different,solo ticket,693
+Syria,Canada,different,shared,694
+US,New York State,same,shared,695
+US,New York State,same,shared,696
+Ireland,US,different,solo ticket,697
+Ireland,New York State,different,shared,698
+US,US,same,solo ticket,699
+Norway,US,different,solo ticket,700
+US,New York State,same,shared,701
+US,US,same,shared,702
+Lebanon,Canada,different,shared,703
+Ireland,New York State,different,shared,704
+Denmark,US,different,solo ticket,705
+Britain,US,different,solo ticket,706
+Britain,New York State,different,shared,707
+US,New York State,same,shared,708
+Britain,Canada,different,shared,709
+Lebanon,US,different,solo ticket,710
+Belgium,Canada,different,solo ticket,711
+US,US,same,shared,712
+Britain,US,different,solo ticket,713
+US,US,same,solo ticket,714
+US,New York State,same,shared,715
+Norway,US,different,solo ticket,716
+US,New York State,same,shared,717
+Britain,US,different,solo ticket,718
+Ireland,New York State,different,solo ticket,719
+US,US,same,shared,720
+Britain,US,different,solo ticket,721
+Denmark,US,different,shared,722
+Ireland,Canada,different,solo ticket,723
+Britain,US,different,solo ticket,724
+US,New York State,same,shared,725
+Croatia,US,different,shared,726
+US,US,same,solo ticket,727
+Ireland,New York State,different,shared,728
+Sweden,US,different,solo ticket,729
+Finland,New York State,different,shared,730
+US,US,same,shared,731
+US,US,same,solo ticket,732
+Ireland,New York State,different,shared,733
+Britain,US,different,solo ticket,734
+Britain,New York State,different,shared,735
+Britain,New York State,different,solo ticket,736
+Britain,US,different,solo ticket,737
+US,US,same,solo ticket,738
+Bulgaria,US,different,solo ticket,739
+Bulgaria,US,unknown,unknown,740
+Britain,New York State,different,solo ticket,741
+Britain,New York State,different,shared,742
+US,New York State,same,solo ticket,743
+Britain,US,different,solo ticket,744
+Finland,US,different,solo ticket,745
+US,US,same,shared,746
+US,US,same,solo ticket,747
+Russian Empire,US,different,solo ticket,748
+US,New York State,same,shared,749
+US,New York State,same,shared,750
+Britain,US,different,solo ticket,751
+Russia,US,unknown,unknown,752
+Belgium,New York State,different,solo ticket,753
+Bulgaria,US,different,shared,754
+Britain,US,different,solo ticket,755
+US,US,same,solo ticket,756
+Sweden,US,different,solo ticket,757
+Britain,US,different,shared,758
+Britain,US,different,shared,759
+Canada,Canada,same,shared,760
+Britain,Canada,different,solo ticket,761
+Finland,Canada,different,shared,762
+Lebanon,US,different,shared,763
+US,US,same,shared,764
+Sweden,US,different,solo ticket,765
+US,New York State,same,solo ticket,766
+US,US,same,shared,767
+Ireland,US,different,solo ticket,768
+Ireland,New York State,different,solo ticket,769
+Norway,US,different,solo ticket,770
+Belgium,US,different,shared,771
+US,US,same,shared,772
+Britain,New York State,different,shared,773
+Lebanon,New York State,unknown,unknown,774
+Britain,US,different,shared,775
+Sweden,US,different,solo ticket,776
+Ireland,New York State,different,shared,777
+US,New York State,different,shared,778
+Ireland,New York State,different,shared,779
+US,US,same,shared,780
+Lebanon,Canada,different,solo ticket,781
+Canada,Canada,same,solo ticket,782
+US,US,same,solo ticket,783
+Britain,US,different,shared,784
+Argentina,New York State,different,shared,785
+Britain,Canada,different,solo ticket,786
+Finland,US,different,solo ticket,787
+Ireland,US,different,solo ticket,788
+Britain,US,different,solo ticket,789
+France,New York State,different,shared,790
+Ireland,US,different,solo ticket,791
+Britain,Canada,different,solo ticket,792
+Britain,US,different,solo ticket,793
+US,New York State,same,shared,794
+Bulgaria,US,different,shared,795
+US,US,same,solo ticket,796
+US,New York State,same,shared,797
+Croatia,US,different,solo ticket,798
+Lebanon,New York State,different,shared,799
+Belgium,US,different,solo ticket,800
+Britain,New York State,different,shared,801
+Britain,US,different,solo ticket,802
+US,US,same,shared,803
+Lebanon,US,different,shared,804
+US,US,same,solo ticket,805
+US,US,same,shared,806
+Ireland,New York State,different,shared,807
+Sweden,US,different,shared,808
+Britain,New York State,different,solo ticket,809
+US,New York State,same,shared,810
+Britain,US,different,solo ticket,811
+Britain,US,different,shared,812
+Britain,US,different,solo ticket,813
+Sweden,Canada,different,solo ticket,814
+Canada,US,different,solo ticket,815
+Britain,New York State,different,shared,816
+Finland,New York State,different,shared,817
+Canada,Canada,same,shared,818
+Sweden,New York State,different,shared,819
+Sweden,US,different,solo ticket,820
+Canada,Canada,same,shared,821
+Croatia,US,different,shared,822
+The Netherlands,New York State,different,solo ticket,823
+Russia,US,unknown,unknown,824
+Finland,US,different,solo ticket,825
+Ireland,US,different,solo ticket,826
+China,New York State,different,solo ticket,827
+Canada,Canada,same,shared,828
+US,US,different,solo ticket,829
+US,New York State,same,shared,830
+Lebanon,US,unknown,unknown,831
+Britain,US,different,shared,832
+Lebanon,New York State,different,shared,833
+Sweden,US,different,solo ticket,834
+Britain,New York State,different,solo ticket,835
+US,US,same,solo ticket,836
+Slovenia,US,different,solo ticket,837
+Britain,New York State,different,shared,838
+China,New York State,different,solo ticket,839
+France,New York State,different,shared,840
+Finland,US,different,solo ticket,841
+Britain,New York State,different,solo ticket,842
+US,US,same,shared,843
+Greece,US,different,solo ticket,844
+Croatia,US,different,solo ticket,845
+US,US,same,solo ticket,846
+Britain,US,different,solo ticket,847
+Bulgaria,US,different,shared,848
+Britain,US,different,solo ticket,849
+France,New York State,different,shared,850
+Sweden,Canada,different,solo ticket,851
+Sweden,US,different,solo ticket,852
+Lebanon,Canada,unknown,unknown,853
+France,US,different,solo ticket,854
+Britain,New York State,different,shared,855
+Britain,US,different,solo ticket,856
+US,US,same,shared,857
+Peru,Peru,same,solo ticket,858
+Lebanon,New York State,different,solo ticket,859
+Lebanon,New York State,different,shared,860
+US,US,same,solo ticket,861
+Britain,US,different,shared,862
+US,New York State,same,shared,863
+Britain,US,different,solo ticket,864
+Britain,New York State,different,solo ticket,865
+US,New York State,same,shared,866
+Spain,Cuba,different,shared,867
+US,US,same,shared,868
+Belgium,US,different,shared,869
+US,US,same,solo ticket,870
+Bosnia,US,different,shared,871
+US,New York State,same,shared,872
+US,New York State,same,shared,873
+Belgium,US,different,shared,874
+Russia,New York State,different,solo ticket,875
+Lebanon,New York State,different,solo ticket,876
+Finland,US,different,solo ticket,877
+Bulgaria,US,different,shared,878
+Bulgaria,US,different,solo ticket,879
+US,US,same,shared,880
+US,US,same,solo ticket,881
+Slovenia,New York State,different,solo ticket,882
+Sweden,US,different,solo ticket,883
+Britain,US,different,solo ticket,884
+Britain,New York State,different,solo ticket,885
+Ireland,US,different,solo ticket,886
+Lithuania,US,different,solo ticket,887
+US,US,same,shared,888
+Britain,US,different,shared,889
+US,New York State,same,shared,890
+Ireland,New York State,different,solo ticket,891
+Ireland,New York State,unknown,unknown,892
+Britain,US,different,shared,893
+Ireland,US,different,solo ticket,894
+Switzerland,US,different,solo ticket,895
+Finland,US,different,shared,896
+Sweden,US,different,solo ticket,897
+Ireland,New York State,different,solo ticket,898
+Siam,US,different,solo ticket,899
+Syria,US,different,solo ticket,900
+Britain,US,different,shared,901
+Bulgaria,US,unknown,unknown,902
+US,US,same,solo ticket,903
+US,US,same,shared,904
+Britain,US,different,solo ticket,905
+US,US,same,solo ticket,906
+Italy,US,different,solo ticket,907
+Ireland,US,different,solo ticket,908
+Lebanon,Canada,different,shared,909
+US,New York State,different,shared,910
+Lebanon,Canada,different,shared,911
+US,New York State,same,shared,912
+Norway,New York State,different,shared,913
+US,New York State,same,shared,914
+Switzerland,US,different,solo ticket,915
+US,New York State,same,solo ticket,916
+Britain,New York State,different,shared,917
+US,US,same,solo ticket,918
+Syria or Lebanon,US,different,solo ticket,919
+US,US,same,solo ticket,920
+Lebanon,US,different,shared,921
+Britain,New York State,different,solo ticket,922
+Channel Islands,US,different,shared,923
+Britain,US,different,solo ticket,924
+Britain,US,different,shared,925
+US,New York State,same,shared,926
+Greece,US,different,solo ticket,927
+Britain,New York State,different,shared,928
+Croatia,US,different,shared,929
+Belgium,US,different,shared,930
+China,New York State,different,solo ticket,931
+Slovenia,US,different,solo ticket,932
+Britain,New York State,different,shared,933
+Russia,US,unknown,unknown,934
+US,US,same,solo ticket,935
+US,US,same,solo ticket,936
+Finland,New York State,different,shared,937
+France,Canada,different,solo ticket,938
+Ireland,New York State,different,solo ticket,939
+US,US,same,shared,940
+Britain,New York State,different,shared,941
+US,US,same,solo ticket,942
+US,New York State,same,shared,943
+Britain,US,different,shared,944
+Canada,Canada,same,shared,945
+France,New York State,different,shared,946
+Ireland,US,different,solo ticket,947
+Croatia,US,different,shared,948
+US,US,same,solo ticket,949
+Britain,US,different,solo ticket,950
+US,New York State,same,solo ticket,951
+Croatia,Canada,different,solo ticket,952
+Australia,Canada,different,solo ticket,953
+Sweden,New York State,different,shared,954
+Ireland,New York State,different,solo ticket,955
+US,New York State,same,solo ticket,956
+US,US,same,shared,957
+Ireland,New York State,different,shared,958
+US,US,same,shared,959
+US,New York State,same,solo ticket,960
+Canada,Canada,same,shared,961
+Ireland,US,different,solo ticket,962
+Bulgaria,US,different,shared,963
+Finland,US,different,solo ticket,964
+Cuba,Cuba,same,solo ticket,965
+US,US,same,shared,966
+US,US,same,shared,967
+Britain,New York State,different,shared,968
+US,New York State,same,shared,969
+US,US,same,shared,970
+Ireland,New York State,different,solo ticket,971
+Lebanon,Canada,unknown,unknown,972
+US,New York State,same,shared,973
+Britain,New York State,different,solo ticket,974
+Macedonia,New York State,unknown,unknown,975
+Ireland,US,different,solo ticket,976
+Lebanon,US,different,shared,977
+US,New York State,different,shared,978
+Britain,New York State,different,solo ticket,979
+Ireland,US,different,solo ticket,980
+Britain,US,different,solo ticket,981
+US,US,same,solo ticket,982
+Norway,US,different,solo ticket,983
+Canada,Canada,same,shared,984
+Britain,New York State,different,solo ticket,985
+Belgium,US,different,solo ticket,986
+Sweden,US,different,solo ticket,987
+Britain,New York State,different,shared,988
+Finland,US,different,solo ticket,989
+Sweden,US,different,solo ticket,990
+Britain,New York State,different,shared,991
+US,US,same,shared,992
+Britain,Canada,different,solo ticket,993
+Ireland,New York State,different,shared,994
+Sweden,US,different,solo ticket,995
+Lebanon,US,different,shared,996
+Norway,New York State,different,shared,997
+Ireland,New York State,different,shared,998
+Ireland,New York State,different,solo ticket,999
+Russia,US,unknown,unknown,1000
+Canada,Canada,same,shared,1001
+US,New York State,same,shared,1002
+Ireland,New York State,different,shared,1003
+US,New York State,same,shared,1004
+Ireland,US,different,solo ticket,1005
+US,New York State,same,shared,1006
+Greece,New York State,different,solo ticket,1007
+Unknown,US,unknown,unknown,1008
+Sweden,US,different,solo ticket,1009
+Canada,Canada,same,solo ticket,1010
+Britain,US,different,solo ticket,1011
+Britain,US,different,solo ticket,1012
+US,US,same,solo ticket,1013
+German Empire,New York State,different,solo ticket,1014
+Britain,New York State,different,shared,1015
+Ireland,New York State,different,solo ticket,1016
+Britain,US,different,solo ticket,1017
+Sweden,US,different,solo ticket,1018
+Ireland,New York State,different,solo ticket,1019
+Britain,New York State,different,shared,1020
+Britain,New York State,different,shared,1021
+Britain,New York State,different,solo ticket,1022
+US,US,same,shared,1023
+France,US,different,solo ticket,1024
+Lebanon,US,different,shared,1025
+Bulgaria,US,unknown,unknown,1026
+Sweden,US,different,solo ticket,1027
+Turkey,Canada,different,shared,1028
+US,US,same,shared,1029
+Belarus,New York State,different,solo ticket,1030
+Britain,New York State,different,solo ticket,1031
+Britain,New York State,different,solo ticket,1032
+Canada,Canada,same,shared,1033
+US,New York State,same,solo ticket,1034
+Britain,New York State,different,shared,1035
+Sweden,New York State,different,solo ticket,1036
+Belgium,US,different,shared,1037
+US,US,same,solo ticket,1038
+Britain,US,different,solo ticket,1039
+US,US,same,solo ticket,1040
+US,US,same,shared,1041
+Unknown,Unknown,unknown,unknown,1042
+Bulgaria,US,different,solo ticket,1043
+Britain,New York State,different,shared,1044
+Sweden,US,different,shared,1045
+Sweden,US,different,solo ticket,1046
+Britain,New York State,different,solo ticket,1047
+US,New York State,same,shared,1048
+Unknown,Unknown,unknown,unknown,1049
+Britain,Canada,different,shared,1050
+Britain,US,different,solo ticket,1051
+Ireland,New York State,different,solo ticket,1052
+Lebanon,US,different,solo ticket,1053
+Britain,US,different,solo ticket,1054
+Britain,New York State,different,shared,1055
+German Empire,US,different,solo ticket,1056
+Switzerland,US,different,shared,1057
+US,US,same,solo ticket,1058
+Britain,US,different,solo ticket,1059
+US,New York State,same,shared,1060
+Sweden,US,different,solo ticket,1061
+Britain,New York State,different,solo ticket,1062
+Turkey,Canada,different,shared,1063
+US,US,same,solo ticket,1064
+Syria,New York State,unknown,unknown,1065
+Sweden,US,different,solo ticket,1066
+South Africa,US,different,solo ticket,1067
+Britain,US,different,solo ticket,1068
+US,US,same,shared,1069
+British India,US,different,solo ticket,1070
+US,US,same,solo ticket,1071
+Canada,Canada,same,solo ticket,1072
+US,US,same,solo ticket,1073
+US,New York State,same,shared,1074
+Ireland,New York State,different,shared,1075
+Canada,Canada,same,shared,1076
+Britain,Canada,different,solo ticket,1077
+Britain,US,different,solo ticket,1078
+Britain,US,different,shared,1079
+Britain,US,different,solo ticket,1080
+US,US,same,solo ticket,1081
+Britain,New York State,different,solo ticket,1082
+US,New York State,same,shared,1083
+Britain,US,different,solo ticket,1084
+US,US,same,solo ticket,1085
+US,New York State,same,solo ticket,1086
+Sweden,New York State,different,solo ticket,1087
+US,New York State,same,solo ticket,1088
+Sweden,US,different,shared,1089
+Channel Islands,New York State,different,solo ticket,1090
+Norway,US,different,solo ticket,1091
+Ireland,New York State,different,solo ticket,1092
+Sweden,US,different,solo ticket,1093
+US,New York State,same,shared,1094
+Britain,US,different,solo ticket,1095
+Britain,US,different,solo ticket,1096
+France,New York State,different,solo ticket,1097
+Ireland,US,different,solo ticket,1098
+Britain,New York State,different,solo ticket,1099
+France,US,different,solo ticket,1100
+Bosnia,US,different,solo ticket,1101
+Norway,New York State,different,shared,1102
+US,US,same,shared,1103
+Britain,US,different,solo ticket,1104
+Britain,US,different,solo ticket,1105
+Sweden,US,different,solo ticket,1106
+Britain,New York State,different,solo ticket,1107
+Ireland,New York State,different,solo ticket,1108
+US,US,same,shared,1109
+US,US,same,shared,1110
+Britain,New York State,unknown,unknown,1111
+Spain,Cuba,different,shared,1112
+Britain,Canada,different,shared,1113
+Britain,New York State,different,solo ticket,1114
+Sweden,New York State,different,solo ticket,1115
+US,US,same,shared,1116
+Lebanon,US,different,solo ticket,1117
+Sweden,US,different,solo ticket,1118
+Ireland,New York State,different,solo ticket,1119
+Britain,New York State,different,solo ticket,1120
+Britain,US,different,solo ticket,1121
+Britain,US,different,solo ticket,1122
+US,US,same,shared,1123
+Finland,Canada,different,shared,1124
+Ireland,New York State,different,shared,1125
+US,New York State,same,shared,1126
+Sweden,US,different,solo ticket,1127
+US,US,same,shared,1128
+Lebanon,New York State,unknown,unknown,1129
+Russian Empire,US,different,solo ticket,1130
+US,US,same,shared,1131
+Sweden,New York State,different,shared,1132
+Britain,Canada,different,shared,1133
+US,New York State,same,solo ticket,1134
+Britain,US,different,solo ticket,1135
+Britain,US,different,shared,1136
+US,US,same,shared,1137
+US,US,same,shared,1138
+US,New York State,same,solo ticket,1139
+Britain,US,different,solo ticket,1140
+Lebanon,US,different,shared,1141
+Britain,US,different,solo ticket,1142
+Finland,US,different,solo ticket,1143
+US,US,same,shared,1144
+Sweden,US,different,solo ticket,1145
+Austria,New York State,different,solo ticket,1146
+Britain,New York State,different,solo ticket,1147
+Ireland,US,different,solo ticket,1148
+Sweden,New York State,different,solo ticket,1149
+US,New York State,same,shared,1150
+Norway,US,different,solo ticket,1151
+US,US,same,solo ticket,1152
+Sweden,US,different,solo ticket,1153
+Britain,US,different,solo ticket,1154
+Sweden,New York State,different,shared,1155
+US,US,same,solo ticket,1156
+Bulgaria,US,unknown,unknown,1157
+Ireland,New York State,different,shared,1158
+Britain,New York State,different,solo ticket,1159
+Britain,US,different,solo ticket,1160
+Croatia,US,different,shared,1161
+Canada,Canada,same,shared,1162
+Ireland,New York State,different,solo ticket,1163
+US,US,same,shared,1164
+Ireland,New York State,different,solo ticket,1165
+Lebanon,New York State,different,solo ticket,1166
+Sweden,US,different,solo ticket,1167
+Channel Islands,New York State,different,shared,1168
+Britain,US,different,solo ticket,1169
+Britain,US,different,solo ticket,1170
+Britain,US,different,solo ticket,1171
+Croatia,US,different,shared,1172
+Britain,US,different,solo ticket,1173
+Ireland,New York State,different,solo ticket,1174
+Lebanon,US,different,solo ticket,1175
+Finland,US,different,solo ticket,1176
+Britain,Canada,different,shared,1177
+Britain,Canada,different,solo ticket,1178
+US,US,same,shared,1179
+Turkey,Canada,different,shared,1180
+Britain,New York State,different,solo ticket,1181
+France,New York State,different,shared,1182
+Ireland,New York State,different,shared,1183
+Lebanon,New York State,different,shared,1184
+US,US,same,solo ticket,1185
+Belgium,US,different,shared,1186
+Bulgaria,US,different,shared,1187
+France,Haiti,different,solo ticket,1188
+Lebanon,US,different,shared,1189
+Britain,New York State,different,shared,1190
+US,US,same,shared,1191
+Sweden,US,different,solo ticket,1192
+France,New York State,different,shared,1193
+Britain,US,different,solo ticket,1194
+Croatia,US,different,shared,1195
+Ireland,US,different,solo ticket,1196
+US,US,same,shared,1197
+Canada,Canada,same,shared,1198
+Britain,US,different,solo ticket,1199
+Canada,Canada,same,shared,1200
+US,US,same,solo ticket,1201
+Croatia,US,different,shared,1202
+Turkey,Canada,different,shared,1203
+Britain,US,different,solo ticket,1204
+Ireland,US,different,solo ticket,1205
+US,New York State,same,shared,1206
+Ireland,New York State,different,solo ticket,1207
+US,New York State,same,shared,1208
+Britain,US,different,solo ticket,1209
+Sweden,New York State,different,solo ticket,1210
+Channel Islands,US,different,shared,1211
+US,US,same,solo ticket,1212
+Turkey,Canada,different,shared,1213
+Britain,US,different,solo ticket,1214
+Britain,New York State,different,shared,1215
+US,US,same,shared,1216
+Argentina,New York State,different,shared,1217
+British India,US,different,solo ticket,1218
+US,New York State,same,shared,1219
+Britain,US,different,solo ticket,1220
+Sweden,US,different,solo ticket,1221
+Britain,US,different,shared,1222
+US,US,same,shared,1223
+Lebanon,US,unknown,unknown,1224
+Lebanon,US,different,shared,1225
+Croatia,US,different,shared,1226
+US,US,same,solo ticket,1227
+Portugal,Brazil,different,solo ticket,1228
+Unknown,Unknown,unknown,unknown,1229
+Channel Islands,US,different,shared,1230
+Lebanon,US,different,shared,1231
+Britain,US,different,solo ticket,1232
+Sweden,US,different,solo ticket,1233
+Britain,US,different,solo ticket,1234
+US,US,same,solo ticket,1235
+Britain,US,different,solo ticket,1236
+Norway,US,different,solo ticket,1237
+US,US,same,solo ticket,1238
+US,US,same,shared,1239
+Britain,New York State,different,shared,1240
+Britain,New York State,different,solo ticket,1241
+US,New York State,same,shared,1242
+Britain,US,different,shared,1243
+Britain,Canada,different,solo ticket,1244
+Britain,US,different,solo ticket,1245
+Britain,US,different,solo ticket,1246
+Britain,US,different,solo ticket,1247
+US,US,same,solo ticket,1248
+Britain,New York State,different,solo ticket,1249
+Ireland,New York State,different,solo ticket,1250
+Sweden,US,different,solo ticket,1251
+Britain,US,different,solo ticket,1252
+Canada,Canada,same,shared,1253
+Britain,US,different,solo ticket,1254
+Croatia,US,different,shared,1255
+US,New York State,same,shared,1256
+Britain,US,different,solo ticket,1257
+Syria,Canada,different,shared,1258
+Finland,US,different,solo ticket,1259
+US,New York State,same,shared,1260
+Spain,Cuba,different,shared,1261
+Britain,US,different,shared,1262
+US,New York State,same,solo ticket,1263
+Britain,New York State,different,shared,1264
+US,Canada,different,solo ticket,1265
+US,US,same,solo ticket,1266
+US,New York State,same,solo ticket,1267
+Switzerland,US,different,shared,1268
+Britain,US,different,shared,1269
+Britain,New York State,different,shared,1270
+Sweden,US,different,solo ticket,1271
+Ireland,New York State,different,shared,1272
+Ireland,New York State,different,solo ticket,1273
+South Africa,US,different,solo ticket,1274
+Britain,US,different,solo ticket,1275
+Britain,US,different,solo ticket,1276
+Britain,US,different,solo ticket,1277
+Sweden,US,different,solo ticket,1278
+US,US,same,solo ticket,1279
+Ireland,US,different,solo ticket,1280
+Sweden,US,different,solo ticket,1281
+Canada,Canada,same,shared,1282
+France,US,different,solo ticket,1283
+US,US,same,solo ticket,1284
+Britain,US,different,solo ticket,1285
+Switzerland,US,different,shared,1286
+US,US,same,solo ticket,1287
+Ireland,Canada,different,solo ticket,1288
+Switzerland,New York State,different,shared,1289
+Sweden,US,different,shared,1290
+US,US,same,shared,1291
+US,US,same,shared,1292
+Britain,US,different,solo ticket,1293
+US,New York State,same,shared,1294
+Uruguay,Uruguay,same,solo ticket,1295
+Britain,New York State,different,shared,1296
+German Empire,New York State,different,solo ticket,1297
+Britain,US,different,shared,1298
+US,US,same,shared,1299
+Ireland,New York State,different,solo ticket,1300
+Britain,US,different,solo ticket,1301
+Ireland,New York State,different,shared,1302
+US,US,same,solo ticket,1303
+Sweden,US,different,shared,1304
+Britain,New York State,different,shared,1305
+Spain,New York State,different,solo ticket,1306
+Norway,US,different,solo ticket,1307
+Britain,New York State,different,shared,1308
+Syria,US,different,solo ticket,1309

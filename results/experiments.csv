@@ -1,5 +1,10 @@
 file,model,features,cv_mean,cv_std,kaggle_ref,public_score
 submission_v1.csv,GradientBoostingClassifier(random_state=42),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.84959,0.01111,60514249,0.75358
 submission_v2.csv,LogisticRegression(max_iter=1000),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.82715,0.00920,60514684,0.77272
+submission_v3.csv,GradientBoostingClassifier(random_state=42),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.84959,0.01111,,
+submission_v4.csv,GradientBoostingClassifier(random_state=42),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.84959,0.01111,,
 submission_v5.csv,LogisticRegression(max_iter=1000),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup Embarked SexClass,0.82940,0.01583,60528122,0.76315
 submission_v6.csv,Hybrid E/G,v2 + survival rates if family known else boosted roles,0.84962,0.01591,60529424,0.77272
+submission_v7.csv,v2/v6 probability blend + group consensus,Equal weights with female and Master travel-group consensus,0.84845,0.01833,60530870,0.78229
+submission_v8.csv,Enhanced logistic + hybrid consensus,v7 + cabin party port,0.85184,0.02297,60533209,0.77511
+submission_v9.csv,Enhanced logistic + hybrid consensus,v7 + cabin party port + 261 historical ages,0.84847,0.02111,60533231,0.77751

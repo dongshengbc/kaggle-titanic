@@ -1,0 +1,10 @@
+# Local Python environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+
+# Original Kaggle competition downloads
+/train.csv
+/test.csv
+/gender_submission.csv
