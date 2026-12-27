@@ -2,3 +2,4 @@ file,model,features,cv_mean,cv_std,kaggle_ref,public_score
 submission_v1.csv,GradientBoostingClassifier(random_state=42),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.84959,0.01111,60514249,0.75358
 submission_v2.csv,LogisticRegression(max_iter=1000),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup,0.82715,0.00920,60514684,0.77272
 submission_v5.csv,LogisticRegression(max_iter=1000),Sex_num Age Fare HasCabin FarePerPerson Pclass Title FamilyGroup Embarked SexClass,0.82940,0.01583,60528122,0.76315
+submission_v6.csv,Hybrid E/G,v2 + survival rates if family known else boosted roles,0.84962,0.01591,60529424,0.77272
