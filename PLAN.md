@@ -40,11 +40,15 @@ Compare v1 Gradient Boosting (`boosting`) and v2 Logistic Regression (`pipe`) us
 
 - [Experiment 1](investigations/overfitting_investigation/README.md) records the ten seed-42 scores in `results/overfitting_investigation_folds.csv`.
 - [Experiment 2](investigations/repeated_cross_validation/README.md) includes seed 42 alongside four additional seeds. Use its 50 scores for the ordinary cross-validation baseline, counting seed 42 only once.
-- Experiment 3 will add 50 grouped scores. Keep diagnostic outputs separate from the submission log.
+- [Experiment 3](investigations/group_cross_validation/README.md) added 50 grouped scores. Boosting lost its advantage on unseen groups. Keep diagnostic outputs separate from the submission log.
 
 If boosting consistently has a larger training gap and loses its validation advantage on unseen groups, test shallower trees or larger minimum leaf sizes on the same splits. If boosting stays ahead under both methods, leave the Kaggle reversal unexplained. If rankings vary, keep v2 as the baseline and report the variation. Reuse these splits for the feature experiments below.
 
-## v3 — Do travel groups improve predictions?
+## Feature engineering
+
+The [seven-feature comparison](investigations/feature_engineering/README.md) selected Embarked and SexClass for v5. Both ordinary and grouped validation improved across all five seeds. TicketGroupSize alone did not help. The surname-based family count below remains a separate idea.
+
+### Original travel group proposal
 
 1. Reproduce v2 with `.venv/bin/python test_v2.py`. Keep logistic regression and its preprocessing fixed. Use the existing five stratified folds with seed 42 for comparison.
 2. Add ticket group size as a separate feature. The existing FarePerPerson already divides fare by this count. Use the same unlabeled ticket counts across train and test.
@@ -56,7 +60,7 @@ If boosting consistently has a larger training gap and loses its validation adva
 ## Submission workflow
 
 - Preserve the existing v2 feature set as a reproducible option when implementing v3. Wire the chosen features into both validation and submission generation.
-- Run `.venv/bin/python make_submission.py --model logistic` once the candidate is selected. The script writes the next version under `results/` and appends local metrics to the log.
+- Run `.venv/bin/python make_submission.py --model logistic --features Embarked SexClass` to regenerate the selected candidate. The script writes the next version under `results/` and appends local metrics to the log.
 - Check all 418 passenger IDs against `gender_submission.csv`, verify binary predictions, and count changes from v2. Submit after approval and record the Kaggle reference and public score in the matching row.
 - Use local comparisons to choose experiments. Reserve the public leaderboard for evaluating selected submissions.
 

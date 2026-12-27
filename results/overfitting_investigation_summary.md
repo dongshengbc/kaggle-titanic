@@ -19,4 +19,4 @@ Both validation means reproduce the recorded baselines. Each gap is training acc
 
 Run `.venv/bin/python -m investigations.overfitting_investigation.diagnose_models` from the project root to refresh [the fold scores](overfitting_investigation_folds.csv). Both pipelines use the same five shuffled stratified folds with seed 42. Each fold fits preprocessing and the classifier on training rows only. FarePerPerson retains the baseline ticket counts across the full unlabeled passenger list.
 
-Repeated splits and travel-group splits remain untested.
+See the follow-up [repeated](../investigations/repeated_cross_validation/README.md) and [grouped](../investigations/group_cross_validation/README.md) validation results.

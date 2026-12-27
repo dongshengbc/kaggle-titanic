@@ -6,18 +6,19 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 
-from test_v2 import X, boosting, feature_cols, forest, pipe, test_fe, y
+from investigations.feature_engineering.features import FEATURES, build
+from test_v2 import X, boosting, feature_cols, forest, pipe as logistic_regression, test_fe, y
 
 RESULTS = Path("results")
-MODELS = {"boosting": boosting, "logistic": pipe, "forest": forest}
+MODELS = {"boosting": boosting, "logistic": logistic_regression, "forest": forest}
 
 
-def evaluate(model):
+def evaluate(model, train=X):
     cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
-    scores = cross_val_score(model, X, y, cv=cv, scoring="accuracy", error_score="raise")
+    scores = cross_val_score(model, train, y, cv=cv, scoring="accuracy", error_score="raise")
     return {
         "model": str(model["model"]),
-        "features": " ".join(feature_cols),
+        "features": " ".join(train.columns),
         "cv_mean": f"{scores.mean():.5f}",
         "cv_std": f"{scores.std():.5f}",
     }
@@ -33,10 +34,12 @@ def log_result(output, metrics, kaggle_ref="", public_score=""):
         writer.writerow(row)
 
 
-def predict(model):
-    model.fit(X, y)
+def predict(model, train=X, test=None):
+    if test is None:
+        test = test_fe[feature_cols]
+    model.fit(train, y)
     submission = test_fe[["PassengerId"]].copy()
-    submission["Survived"] = model.predict(test_fe[feature_cols])
+    submission["Survived"] = model.predict(test)
     sample = pd.read_csv("gender_submission.csv")
     if not submission.columns.equals(sample.columns) or not submission["PassengerId"].equals(
         sample["PassengerId"]
@@ -50,9 +53,16 @@ def predict(model):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", choices=MODELS, default="boosting")
-    model = MODELS[parser.parse_args().model]
-    metrics = evaluate(model)
-    submission = predict(model)
+    parser.add_argument("--features", nargs="+", choices=FEATURES,
+                        help="Optional feature variants for logistic regression")
+    args = parser.parse_args()
+    if args.features and args.model != "logistic":
+        parser.error("--features requires --model logistic")
+    model, train, test = MODELS[args.model], X, test_fe[feature_cols]
+    if args.features:
+        model, train, test = build(args.features)
+    metrics = evaluate(model, train)
+    submission = predict(model, train, test)
     RESULTS.mkdir(exist_ok=True)
     versions = [
         int(path.stem.removeprefix("submission_v"))

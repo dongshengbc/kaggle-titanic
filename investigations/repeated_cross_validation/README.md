@@ -17,7 +17,7 @@ Gradient Boosting won 18 of 25 matched folds. Logistic Regression won six, and o
 | 45 | +0.34 | 2 | 2 | 1 |
 | 46 | +2.25 | 4 | 1 | 0 |
 
-Boosting continued to show a larger training gap despite its local validation advantage. The repetitions reuse the same 891 passengers, so the counts describe split sensitivity and cannot establish the likely leaderboard winner. Keep Logistic Regression as the baseline and [test unseen travel groups next](../../PLAN.md).
+Boosting continued to show a larger training gap despite its local validation advantage. The repetitions reuse the same 891 passengers, so the counts describe split sensitivity and cannot establish the likely leaderboard winner. Keep Logistic Regression as the baseline given the near tie on [unseen travel groups](../group_cross_validation/README.md).
 
 ## Reproduce the comparison
 
